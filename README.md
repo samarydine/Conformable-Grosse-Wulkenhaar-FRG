@@ -1,4 +1,3 @@
-```
 # Numerics for "Renormalisation group flow of conformable Grosse–Wulkenhaar models"
 
 D. Ousmane Samary, B. W. Kpera, A. Akpassou (2026).
@@ -41,5 +40,3 @@ The sums over levels are completed by the Weyl law above the last level.
 
 ## Licence
 To be chosen by the authors before publication (MIT is suggested).
-
-```
