@@ -1,0 +1,423 @@
+{
+ "script": "s08_frg",
+ "passed": 83,
+ "failed": 0,
+ "seconds": 36,
+ "checks": [
+  {
+   "ok": true,
+   "label": "Table 6, T1, s=0.25, mu*",
+   "text": "-0.46923037   article -0.469"
+  },
+  {
+   "ok": true,
+   "label": "Table 6, T1, s=0.25, g*",
+   "text": "0.40240066   article 0.402"
+  },
+  {
+   "ok": true,
+   "label": "Table 6, T1, s=0.25, eta*",
+   "text": "-0.07811192   article -0.078"
+  },
+  {
+   "ok": true,
+   "label": "Table 6, T1, s=0.25, theta1",
+   "text": "1.0288385   article 1.029"
+  },
+  {
+   "ok": true,
+   "label": "Table 6, T1, s=0.25, theta2",
+   "text": "-3.6711608   article -3.671"
+  },
+  {
+   "ok": true,
+   "label": "Table 6, Ward, s=0.25, theta1",
+   "text": "0.95107686   article 0.951"
+  },
+  {
+   "ok": true,
+   "label": "Table 6, Ward, s=0.25, theta2",
+   "text": "-3.5590174   article -3.559"
+  },
+  {
+   "ok": true,
+   "label": "Table 6, T1, s=0.5, mu*",
+   "text": "-0.43895475   article -0.439"
+  },
+  {
+   "ok": true,
+   "label": "Table 6, T1, s=0.5, g*",
+   "text": "0.43321951   article 0.433"
+  },
+  {
+   "ok": true,
+   "label": "Table 6, T1, s=0.5, eta*",
+   "text": "-0.14883063   article -0.149"
+  },
+  {
+   "ok": true,
+   "label": "Table 6, T1, s=0.5, theta1",
+   "text": "1.0514423   article 1.051"
+  },
+  {
+   "ok": true,
+   "label": "Table 6, T1, s=0.5, theta2",
+   "text": "-3.2305923   article -3.231"
+  },
+  {
+   "ok": true,
+   "label": "Table 6, Ward, s=0.5, theta1",
+   "text": "0.90543699   article 0.905"
+  },
+  {
+   "ok": true,
+   "label": "Table 6, Ward, s=0.5, theta2",
+   "text": "-3.2344998   article -3.234"
+  },
+  {
+   "ok": true,
+   "label": "Table 6, T1, s=1, mu*",
+   "text": "-0.37709372   article -0.377"
+  },
+  {
+   "ok": true,
+   "label": "Table 6, T1, s=1, g*",
+   "text": "0.49065516   article 0.491"
+  },
+  {
+   "ok": true,
+   "label": "Table 6, T1, s=1, eta*",
+   "text": "-0.2670351   article -0.267"
+  },
+  {
+   "ok": true,
+   "label": "Table 6, T1, s=1, theta1",
+   "text": "1.0744767   article 1.074"
+  },
+  {
+   "ok": true,
+   "label": "Table 6, T1, s=1, theta2",
+   "text": "-2.2471492   article -2.247"
+  },
+  {
+   "ok": true,
+   "label": "Table 6, Ward, s=1, theta1",
+   "text": "0.83197559   article 0.832"
+  },
+  {
+   "ok": true,
+   "label": "Table 6, Ward, s=1, theta2",
+   "text": "-2.6940446   article -2.694"
+  },
+  {
+   "ok": true,
+   "label": "Table 6, T1, s=1.5, mu*",
+   "text": "-0.30210285   article -0.302"
+  },
+  {
+   "ok": true,
+   "label": "Table 6, T1, s=1.5, g*",
+   "text": "0.51707556   article 0.517"
+  },
+  {
+   "ok": true,
+   "label": "Table 6, T1, s=1.5, eta*",
+   "text": "-0.32246187   article -0.322"
+  },
+  {
+   "ok": true,
+   "label": "Table 6, T1, s=1.5, theta1",
+   "text": "1.0353992   article 1.035"
+  },
+  {
+   "ok": true,
+   "label": "Table 6, T1, s=1.5, theta2",
+   "text": "-1.1978834   article -1.198"
+  },
+  {
+   "ok": true,
+   "label": "Table 6, Ward, s=1.5, theta1",
+   "text": "0.81616067   article 0.816"
+  },
+  {
+   "ok": true,
+   "label": "Table 6, Ward, s=1.5, theta2",
+   "text": "-2.5955454   article -2.596"
+  },
+  {
+   "ok": true,
+   "label": "Table 6, T1, s=1.75, mu*",
+   "text": "-0.24317088   article -0.243"
+  },
+  {
+   "ok": true,
+   "label": "Table 6, T1, s=1.75, g*",
+   "text": "0.48744848   article 0.487"
+  },
+  {
+   "ok": true,
+   "label": "Table 6, T1, s=1.75, eta*",
+   "text": "-0.28923363   article -0.289"
+  },
+  {
+   "ok": true,
+   "label": "Table 6, T1, s=1.75, theta1",
+   "text": "0.9682161   article 0.968"
+  },
+  {
+   "ok": true,
+   "label": "Table 6, T1, s=1.75, theta2",
+   "text": "-0.62900769   article -0.629"
+  },
+  {
+   "ok": true,
+   "label": "s_c",
+   "text": "1.7141828   article 1.71418"
+  },
+  {
+   "ok": true,
+   "label": "1-eps1-eps2 decreases from 3/4 to 1/2 on 0<s<2",
+   "text": "0.7496 .. 0.5179"
+  },
+  {
+   "ok": true,
+   "label": "g*/sqrt(2-s) at 2-s=1e-02",
+   "text": "1.8872898   article 1.887"
+  },
+  {
+   "ok": true,
+   "label": "g*/sqrt(2-s) at 2-s=1e-03",
+   "text": "2.1700059   article 2.170"
+  },
+  {
+   "ok": true,
+   "label": "g*/sqrt(2-s) at 2-s=1e-04",
+   "text": "2.2733622   article 2.273"
+  },
+  {
+   "ok": true,
+   "label": "Prop. 8.9 (ii): exponent",
+   "text": "0.82287566   article 0.823"
+  },
+  {
+   "ok": true,
+   "label": "Prop. 8.9 (ii): exponent",
+   "text": "-1.8228757   article -1.823"
+  },
+  {
+   "ok": true,
+   "label": "Table 7, s=1.1: mu* from (8.10)",
+   "text": "-0.88229643   article -0.8823"
+  },
+  {
+   "ok": true,
+   "label": "Table 7, s=1.1: g*",
+   "text": "0.036670347   article 0.0367"
+  },
+  {
+   "ok": true,
+   "label": "   integration of (8.9) agrees",
+   "text": "2.9e-13"
+  },
+  {
+   "ok": true,
+   "label": "Table 7, s=1.25: mu* from (8.10)",
+   "text": "-0.68725912   article -0.6873"
+  },
+  {
+   "ok": true,
+   "label": "Table 7, s=1.25: g*",
+   "text": "0.20165597   article 0.2017"
+  },
+  {
+   "ok": true,
+   "label": "   integration of (8.9) agrees",
+   "text": "3.1e-12"
+  },
+  {
+   "ok": true,
+   "label": "Table 7, s=1.5: mu* from (8.10)",
+   "text": "-0.38834672   article -0.3883"
+  },
+  {
+   "ok": true,
+   "label": "Table 7, s=1.5: g*",
+   "text": "0.43586452   article 0.4359"
+  },
+  {
+   "ok": true,
+   "label": "   integration of (8.9) agrees",
+   "text": "6.2e-12"
+  },
+  {
+   "ok": true,
+   "label": "Table 7, s=1.6: mu* from (8.10)",
+   "text": "-0.28731037   article -0.2873"
+  },
+  {
+   "ok": true,
+   "label": "Table 7, s=1.6: g*",
+   "text": "0.43779766   article 0.4378"
+  },
+  {
+   "ok": true,
+   "label": "   integration of (8.9) agrees",
+   "text": "2.9e-12"
+  },
+  {
+   "ok": true,
+   "label": "Table 7, s=1.75: mu* from (8.10)",
+   "text": "-0.15814407   article -0.1581"
+  },
+  {
+   "ok": true,
+   "label": "Table 7, s=1.75: g*",
+   "text": "0.33624027   article 0.3362"
+  },
+  {
+   "ok": true,
+   "label": "   integration of (8.9) agrees",
+   "text": "-3.4e-12"
+  },
+  {
+   "ok": true,
+   "label": "Table 7, s=1.9: mu* from (8.10)",
+   "text": "-0.05512445   article -0.0551"
+  },
+  {
+   "ok": true,
+   "label": "Table 7, s=1.9: g*",
+   "text": "0.14764364   article 0.1476"
+  },
+  {
+   "ok": true,
+   "label": "   integration of (8.9) agrees",
+   "text": "-1.2e-12"
+  },
+  {
+   "ok": true,
+   "label": "truncation n_tr=10, s=3/2: mu*",
+   "text": "-0.38835908   article -0.38836"
+  },
+  {
+   "ok": true,
+   "label": "   exponent",
+   "text": "0.4999523   article 0.5000"
+  },
+  {
+   "ok": true,
+   "label": "   exponent",
+   "text": "-0.49986618   article -0.4999"
+  },
+  {
+   "ok": true,
+   "label": "   exponent",
+   "text": "-1.5038971   article -1.504"
+  },
+  {
+   "ok": true,
+   "label": "truncation n_tr=6, s=7/4: exponent",
+   "text": "0.74998526   article 0.75"
+  },
+  {
+   "ok": true,
+   "label": "truncation n_tr=6, s=7/4: exponent",
+   "text": "-0.25009002   article -0.25"
+  },
+  {
+   "ok": true,
+   "label": "truncation n_tr=6, s=7/4: exponent",
+   "text": "-1.2500445   article -1.25"
+  },
+  {
+   "ok": true,
+   "label": "s=0.5: truncation n_tr=3 selects n_tr-1 points",
+   "text": "2"
+  },
+  {
+   "ok": true,
+   "label": "s=0.5: truncation n_tr=5 selects n_tr-1 points",
+   "text": "4"
+  },
+  {
+   "ok": true,
+   "label": "s=0.5: truncation n_tr=7 selects n_tr-1 points",
+   "text": "6"
+  },
+  {
+   "ok": true,
+   "label": "s=1.0: truncation n_tr=3 selects n_tr-1 points",
+   "text": "2"
+  },
+  {
+   "ok": true,
+   "label": "s=1.0: truncation n_tr=5 selects n_tr-1 points",
+   "text": "4"
+  },
+  {
+   "ok": true,
+   "label": "s=1.0: truncation n_tr=7 selects n_tr-1 points",
+   "text": "6"
+  },
+  {
+   "ok": true,
+   "label": "exponential regulator, Ward, s=1.0: theta1 at minimal sensitivity (b=4.06)",
+   "text": "0.84320423   article 0.843"
+  },
+  {
+   "ok": true,
+   "label": "   within 1.5 % of the Litim value",
+   "text": "1.35%"
+  },
+  {
+   "ok": true,
+   "label": "exponential regulator, Ward, s=0.5: theta1 at minimal sensitivity (b=3.01)",
+   "text": "0.91661284   article 0.917"
+  },
+  {
+   "ok": true,
+   "label": "   within 1.5 % of the Litim value",
+   "text": "1.28%"
+  },
+  {
+   "ok": true,
+   "label": "exponential regulator, Ward, s=0.25: theta1 at minimal sensitivity (b=2.69)",
+   "text": "0.95835733   article 0.958"
+  },
+  {
+   "ok": true,
+   "label": "   within 1.5 % of the Litim value",
+   "text": "0.77%"
+  },
+  {
+   "ok": true,
+   "label": "exponential regulator, (8.12), s=1, b=1.0: eta*",
+   "text": "-1.0297945   article -1.03"
+  },
+  {
+   "ok": true,
+   "label": "exponential regulator, (8.12), s=1, b=4.0: eta*",
+   "text": "-0.17364475   article -0.17"
+  },
+  {
+   "ok": true,
+   "label": "Remark 8.11, D=2: threshold/Weyl within 3.4 % for Lambda>=10, 2 % for >=30",
+   "text": "3.33% 1.90%"
+  },
+  {
+   "ok": true,
+   "label": "   boundary term averaged over a decade within 1 %",
+   "text": "-0.88% -0.26% 0.21%"
+  },
+  {
+   "ok": true,
+   "label": "Remark 8.11, D=4: threshold/Weyl within 3.4 % for Lambda>=10, 2 % for >=30",
+   "text": "2.79% 1.39%"
+  },
+  {
+   "ok": true,
+   "label": "   boundary term averaged over a decade within 1 %",
+   "text": "0.22% -0.12% 0.01%"
+  }
+ ]
+}

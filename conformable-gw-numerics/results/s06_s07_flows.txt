@@ -1,0 +1,58 @@
+==============================================================================
+Flows below and on the critical line
+==============================================================================
+  OK     Table 5, alpha=0.75, w0=0.1: mu_c/mu_0: 0.0054899201   article 5.5e-3
+  OK     Table 5, alpha=0.75, w0=0.1: G(mu_c): 1.6855901   article 1.69
+  OK        integration = closed forms (6.3)-(6.4): 2e-12 4e-11
+  OK     Table 5, alpha=0.75, w0=0.5: mu_c/mu_0: 0.0097582273   article 9.8e-3
+  OK     Table 5, alpha=0.75, w0=0.5: G(mu_c): 1.0032357   article 1.00
+  OK        integration = closed forms (6.3)-(6.4): -6e-12 -3e-13
+  OK     Table 5, alpha=0.5, w0=0.1: mu_c/mu_0: 0.021653397   article 2.2e-2
+  OK     Table 5, alpha=0.5, w0=0.1: G(mu_c): 1.5770951   article 1.58
+  OK        integration = closed forms (6.3)-(6.4): 2e-13 3e-12
+  OK     Table 5, alpha=0.5, w0=0.5: mu_c/mu_0: 0.040294187   article 4.0e-2
+  OK     Table 5, alpha=0.5, w0=0.5: G(mu_c): 0.70647754   article 0.71
+  OK        integration = closed forms (6.3)-(6.4): -1e-11 8e-12
+  OK     Table 5, alpha=0.25, w0=0.1: mu_c/mu_0: 0.061623486   article 6.2e-2
+  OK     Table 5, alpha=0.25, w0=0.1: G(mu_c): 0.98648933   article 0.99
+  OK        integration = closed forms (6.3)-(6.4): 2e-12 -6e-12
+  OK     Table 5, alpha=0.25, w0=0.5: mu_c/mu_0: 0.11362294   article 1.1e-1
+  OK     Table 5, alpha=0.25, w0=0.5: G(mu_c): 0.35976961   article 0.36
+  OK        integration = closed forms (6.3)-(6.4): -5e-12 -1e-13
+  OK     Table 5, alpha=0.1, w0=0.1: mu_c/mu_0: 0.12874572   article 1.3e-1
+  OK     Table 5, alpha=0.1, w0=0.1: G(mu_c): 0.44277664   article 0.44
+  OK        integration = closed forms (6.3)-(6.4): 5e-14 6e-13
+  OK     Table 5, alpha=0.1, w0=0.5: mu_c/mu_0: 0.2314202   article 2.3e-1
+  OK     Table 5, alpha=0.1, w0=0.5: G(mu_c): 0.14889341   article 0.15
+  OK        integration = closed forms (6.3)-(6.4): -9e-12 2e-12
+  OK     alpha=1/2, w0=0.1: G: 1.5770951   article 1.5771
+  OK     alpha=1/2, w0=0.1: mu_c/mu_0: 0.021653397   article 0.0217
+  OK     alpha=1/2, w0=0.5: G: 0.70647754   article 0.7065
+  OK     alpha=1/2, w0=0.5: mu_c/mu_0: 0.040294187   article 0.0403
+  OK     mu_c/mu_0, alpha=0.1, w0=0.1: 0.12874572   article 0.13
+  OK     mu_c/mu_0, alpha=0.02, w0=0.1: 0.30810764   article 0.31
+  OK     mu_c/mu_0, alpha=0.01, w0=0.1: 0.41982398   article 0.42
+  OK     replacing alpha by c(mu): mu_c changes by < 1.3 %, G by < 0.04, < 0.3 % for mu0 >= 1e3: 1.28% 0.039 0.16%
+  OK     stability matrix ((-1,-2),(0,-1)): [[-1.0, -2.0], [0.0, -1.0]]
+  OK     A - z2 at (4,1), cut-off 100: -1.9415609   article -1.942
+  OK     A - z2 at (4,1), cut-off 200: -1.9703951   article -1.970
+  OK     A - z2 at (4,1), cut-off 400: -1.9850994   article -1.985
+  OK     A - z2 at (4,1), cut-off 800: -1.9925249   article -1.993
+  OK     A - z2 at (4,1), cut-off 1600: -1.9962562   article -1.996
+  OK     tau_c at (8,1/2), closed form: 2.0277825   article 2.02778
+  OK     tau_c at (8,1/2), integration: 2.0277825   article 2.02777  (tol 1.5e-05)
+  OK     alpha=1: lambda/Omega^2 constant: 1e-10
+  OK     alpha=1: 8 a' C tau Omega^2 -> 1: 1.00007
+  OK     Remark 7.9, alpha=0.750, N=15: 0.047802106   article 0.0478
+  OK     Remark 7.9, alpha=0.750, N=30: 0.03047986   article 0.0305
+  OK     Remark 7.9, alpha=0.750, N=60: 0.019322961   article 0.0193
+  OK     Remark 7.9, alpha=0.750, N=100: 0.013781298   article 0.0138
+  OK     Remark 7.9, alpha=0.400, N=15: 0.0077014329   article 0.00770
+  OK     Remark 7.9, alpha=0.400, N=30: 0.0076194463   article 0.00762
+  OK     Remark 7.9, alpha=0.400, N=60: 0.0075846453   article 0.00758
+  OK     Remark 7.9, alpha=0.400, N=100: 0.0075731731   article 0.00757
+  OK     Remark 7.9, alpha=0.333, N=15: 0.0017771505   article 0.001777
+  OK     Remark 7.9, alpha=0.333, N=30: 0.0017739401   article 0.001774
+  OK     Remark 7.9, alpha=0.333, N=60: 0.0017730526   article 0.001773
+  OK     Remark 7.9, alpha=0.333, N=100: 0.0017728539   article 0.001773
+  --> 54 passed, 0 failed, 9 s

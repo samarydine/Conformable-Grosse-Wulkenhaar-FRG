@@ -1,0 +1,47 @@
+==============================================================================
+Weyl law and Table 2
+==============================================================================
+  OK     level E_0, alpha=1/2 (AOS-I): 0.043647757   article 0.0436478
+  OK     level E_1, alpha=1/2 (AOS-I): 0.22286027   article 0.2228603
+  OK     level E_2, alpha=1/2 (AOS-I): 0.58251196   article 0.5825120
+  OK     c_alpha E_n^alpha-(n+1/2), alpha=3/4, n=10, grid 1400: 0.002228007   article 0.0022
+  OK     c_alpha E_n^alpha-(n+1/2), alpha=3/4, n=100, grid 1400: 0.00022798029   article 0.0002
+  OK     c_alpha E_n^alpha-(n+1/2), alpha=3/4, n=300, grid 1400: 8.6902523e-05   article 0.0001
+  OK     c_alpha E_n^alpha-(n+1/2), alpha=3/4, n=10, grid 2000: 0.0022278906   article 0.0022
+  OK     c_alpha E_n^alpha-(n+1/2), alpha=3/4, n=100, grid 2000: 0.00022790209   article 0.0002
+  OK     c_alpha E_n^alpha-(n+1/2), alpha=3/4, n=300, grid 2000: 7.6242888e-05   article 0.0001
+  OK     c_alpha E_n^alpha-(n+1/2), alpha=2/3, n=10, grid 1400: 0.0039123726   article 0.0039
+  OK     c_alpha E_n^alpha-(n+1/2), alpha=2/3, n=100, grid 1400: 0.00040640631   article 0.0004
+  OK     c_alpha E_n^alpha-(n+1/2), alpha=2/3, n=300, grid 1400: 0.00013806047   article 0.0001
+  OK     c_alpha E_n^alpha-(n+1/2), alpha=2/3, n=10, grid 2000: 0.0039123413   article 0.0039
+  OK     c_alpha E_n^alpha-(n+1/2), alpha=2/3, n=100, grid 2000: 0.00040638959   article 0.0004
+  OK     c_alpha E_n^alpha-(n+1/2), alpha=2/3, n=300, grid 2000: 0.00013591599   article 0.0001
+  OK     levels below 1, alpha=0.500: 3   article 3
+  OK     c_alpha, alpha=0.500: 3.3385074   article 3.3
+  OK     levels below 1, alpha=0.333: 7   article 7
+  OK     c_alpha, alpha=0.333: 6.9575716   article 7.0
+  OK     levels below 1, alpha=0.250: 12   article 12
+  OK     c_alpha, alpha=0.250: 11.852257   article 11.9
+  OK     levels below 1, alpha=0.200: 18   article 18
+  OK     c_alpha, alpha=0.200: 18.021253   article 18.0
+  OK     Table 2: c_D (2,0.250): 11.852257   article 11.85
+  OK     Table 2: C (2,0.250): 15.655373   article 15.66
+  OK     Table 2: c_D (2,0.333): 6.9575716   article 6.96
+  OK     Table 2: C (2,0.333): 10.599833   article 10.60
+  OK     Table 2: c_D (2,0.500): 3.3385074   article 3.34
+  OK     Table 2: C (2,0.500): 7.4162987   article 7.42
+  OK     Table 2: c_D (2,0.750): 1.6364551   article 1.64
+  OK     Table 2: C (2,0.750): 9.1707053   article 9.17
+  OK     Table 2: c_D (4,0.250): 130.22648   article 130.2
+  OK     Table 2: C (4,0.250): 289.29051   article 289.3
+  OK     Table 2: c_D (4,0.333): 42.75955   article 42.8
+  OK     Table 2: C (4,0.333): 164.1526   article 164.2
+  OK     Table 2: c_D (6,0.250): 1349.0291   article 1349
+  OK     Table 2: C (6,0.250): 7559.968   article 7560
+  OK     c_D (6,1/6): 14876.06   article 1.49e4
+  OK     tadpole at mu=10 against item 1, in %, alpha=0.25: -0.12444898   article -0.12
+  OK     tadpole at mu=10 against item 1, in %, alpha=0.5: -0.053363988   article -0.05
+  OK     grid against oscillator basis, alpha=0.750: levels 5.2e-06, |X1| 5.2e-06
+  OK     grid against oscillator basis, alpha=0.500: levels 4.5e-09, |X1| 4.7e-07
+  OK     grid against oscillator basis, alpha=0.333: levels 3.5e-06, |X1| 7.4e-09
+  --> 43 passed, 0 failed, 36 s

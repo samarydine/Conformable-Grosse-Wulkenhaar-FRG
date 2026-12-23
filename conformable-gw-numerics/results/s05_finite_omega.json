@@ -1,0 +1,113 @@
+{
+ "script": "s05_finite_omega",
+ "passed": 21,
+ "failed": 0,
+ "seconds": 849,
+ "checks": [
+  {
+   "ok": true,
+   "label": "conjugate gradient against dense inversion (article 1e-15)",
+   "text": "4.4e-16"
+  },
+  {
+   "ok": true,
+   "label": "omega -> 0 agrees with the exact order (article 2e-4)",
+   "text": "1.4e-07"
+  },
+  {
+   "ok": true,
+   "label": "spread at mu=64 <= 3e-3",
+   "text": "1.2e-05"
+  },
+  {
+   "ok": true,
+   "label": "minimum of c, alpha=0.250",
+   "text": "0.25234601   article 0.252"
+  },
+  {
+   "ok": true,
+   "label": "maximum of c, alpha=0.250",
+   "text": "0.25296358   article 0.253"
+  },
+  {
+   "ok": true,
+   "label": "omega -> 0 agrees with the exact order (article 2e-4)",
+   "text": "4.4e-06"
+  },
+  {
+   "ok": true,
+   "label": "spread at mu=64 <= 3e-3",
+   "text": "8.6e-05"
+  },
+  {
+   "ok": true,
+   "label": "minimum of c, alpha=0.333",
+   "text": "0.33676015   article 0.337"
+  },
+  {
+   "ok": true,
+   "label": "maximum of c, alpha=0.333",
+   "text": "0.33954914   article 0.340"
+  },
+  {
+   "ok": true,
+   "label": "spread at mu=4, alpha=0.5",
+   "text": "0.011613495   article 0.012"
+  },
+  {
+   "ok": true,
+   "label": "omega -> 0 agrees with the exact order (article 2e-4)",
+   "text": "3.8e-05"
+  },
+  {
+   "ok": true,
+   "label": "spread at mu=64 <= 3e-3",
+   "text": "7.7e-04"
+  },
+  {
+   "ok": true,
+   "label": "minimum of c, alpha=0.500",
+   "text": "0.49010654   article 0.490"
+  },
+  {
+   "ok": true,
+   "label": "maximum of c, alpha=0.500",
+   "text": "0.50344125   article 0.503"
+  },
+  {
+   "ok": true,
+   "label": "spread at mu=4, alpha=0.75",
+   "text": "0.043802701   article 0.044"
+  },
+  {
+   "ok": true,
+   "label": "omega -> 0 agrees with the exact order (article 2e-4)",
+   "text": "1.4e-04"
+  },
+  {
+   "ok": true,
+   "label": "spread at mu=64 <= 3e-3",
+   "text": "3.1e-03"
+  },
+  {
+   "ok": true,
+   "label": "minimum of c, alpha=0.750",
+   "text": "0.68740851   article 0.687"
+  },
+  {
+   "ok": true,
+   "label": "maximum of c, alpha=0.750",
+   "text": "0.74803807   article 0.748"
+  },
+  {
+   "ok": true,
+   "label": "without the tail, min",
+   "text": "0.649171   article 0.649"
+  },
+  {
+   "ok": true,
+   "label": "without the tail, max",
+   "text": "0.72726709   article 0.727"
+  }
+ ]
+}

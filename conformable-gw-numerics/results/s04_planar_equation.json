@@ -1,0 +1,78 @@
+{
+ "script": "s04_planar_equation",
+ "passed": 14,
+ "failed": 0,
+ "seconds": 408,
+ "checks": [
+  {
+   "ok": true,
+   "label": "symmetry of the solution, alpha=0.75",
+   "text": "6.4e-15"
+  },
+  {
+   "ok": true,
+   "label": "symmetry of the solution, alpha=0.5",
+   "text": "4.0e-14"
+  },
+  {
+   "ok": true,
+   "label": "symmetry of the solution, alpha=0.25",
+   "text": "1.1e-08"
+  },
+  {
+   "ok": true,
+   "label": "range of Upsilon (article: 1 < Upsilon <= 1.12)",
+   "text": "1.00207 .. 1.1201"
+  },
+  {
+   "ok": true,
+   "label": "(4.3) against one-loop vertex, alpha=0.75, h=0.1",
+   "text": "0.2130649   article 0.21"
+  },
+  {
+   "ok": true,
+   "label": "(4.3) against one-loop vertex, alpha=0.75, h=0.05",
+   "text": "0.11450777   article 0.11"
+  },
+  {
+   "ok": true,
+   "label": "(4.3) against one-loop vertex, alpha=0.75, h=0.025",
+   "text": "0.059012459   article 0.06"
+  },
+  {
+   "ok": true,
+   "label": "Richardson, in %, alpha=0.75",
+   "text": "1.9101243   article 1.9"
+  },
+  {
+   "ok": true,
+   "label": "(4.3) against one-loop vertex, alpha=0.5, h=0.1",
+   "text": "0.24700712   article 0.25"
+  },
+  {
+   "ok": true,
+   "label": "(4.3) against one-loop vertex, alpha=0.5, h=0.05",
+   "text": "0.12631443   article 0.13"
+  },
+  {
+   "ok": true,
+   "label": "(4.3) against one-loop vertex, alpha=0.5, h=0.025",
+   "text": "0.063504417   article 0.06"
+  },
+  {
+   "ok": true,
+   "label": "Richardson, in %, alpha=0.5",
+   "text": "1.1710857   article 1.2"
+  },
+  {
+   "ok": true,
+   "label": "(4.3) against one-loop vertex, alpha=0.25, h=0.1",
+   "text": "0.23992243   article 0.24"
+  },
+  {
+   "ok": true,
+   "label": "(4.3) against one-loop vertex, alpha=0.25, h=0.05",
+   "text": "0.12020761   article 0.12"
+  }
+ ]
+}

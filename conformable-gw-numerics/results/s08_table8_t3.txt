@@ -1,0 +1,43 @@
+==============================================================================
+T3 flow, s = 2
+==============================================================================
+  OK     Table 8, ghat=0.1, mu: -0.034768542   article -0.0348
+  OK     Table 8, ghat=0.1, c: 0.0040150251   article 0.0040
+  OK     Table 8, ghat=0.1, nu: -0.00028780868   article -0.0003
+  OK     Table 8, ghat=0.1, eta: -0.034899872   article -0.0349
+  OK     Table 8, ghat=0.1, g: 0.099995997   article 0.1000
+  OK     Table 8, ghat=0.1, theta_mu: 0.96281292   article 0.963
+  OK     Table 8, ghat=0.1, theta_3: -0.99983204   article -1.000
+  OK     Table 8, ghat=0.1, theta_4: -1.1138815   article -1.114
+  OK        marginal exponent: -0e+00
+  OK     Table 8, ghat=0.3, mu: -0.11661047   article -0.1166
+  OK     Table 8, ghat=0.3, c: 0.010903716   article 0.0109
+  OK     Table 8, ghat=0.3, nu: -0.0028642303   article -0.0029
+  OK     Table 8, ghat=0.3, eta: -0.1192396   article -0.1192
+  OK     Table 8, ghat=0.3, g: 0.2995992   article 0.2996
+  OK     Table 8, ghat=0.3, theta_mu: 0.85331422   article 0.853
+  OK     Table 8, ghat=0.3, theta_3: -0.99804925   article -0.998
+  OK     Table 8, ghat=0.3, theta_4: -1.4581912   article -1.458
+  OK        marginal exponent: -0e+00
+  OK     Table 8, ghat=0.6, mu: -0.36965463   article -0.3697
+  OK     Table 8, ghat=0.6, c: 0.014119116   article 0.0141
+  OK     Table 8, ghat=0.6, nu: -0.02129435   article -0.0213
+  OK     Table 8, ghat=0.6, eta: -0.44967246   article -0.4497
+  OK     Table 8, ghat=0.6, g: 0.58110827   article 0.5811
+  OK     Table 8, ghat=0.6, theta_mu: 0.18857341   article 0.189
+  OK     Table 8, ghat=0.6, theta_3: -0.98637676   article -0.986
+  OK     Table 8, ghat=0.6, theta_4: -3.4843258   article -3.484
+  OK        marginal exponent: -0e+00
+  OK     fold, step 0.001: ghat_max: 0.60558382   article 0.605584  (tol 1.1e-06)
+  OK     fold: mu*: -0.41035429   article -0.41035  (tol 3e-05)
+  OK     fold: eta*: -0.5232284   article -0.5232
+  OK     fold: c: 0.012573783   article 0.0126
+  OK     fold: nu: -0.025377045   article -0.0254
+  OK     fold: g*: 0.58035864   article 0.5804
+  OK     fold: mass exponent vanishes: [ 0.     -0.     -0.9886 -4.0515]
+  OK     fold: theta_3: -0.98859035   article -0.989
+  OK     fold: theta_4: -4.0515171   article -4.052
+  OK     fold, step 0.002: ghat_max: 0.60558374   article 0.605584  (tol 1.1e-06)
+  OK     fold, step 0.004: ghat_max: 0.60558345   article 0.605584  (tol 1.1e-06)
+  OK     mu* below which eta* < -1: -0.58841707   article -0.59
+  --> 39 passed, 0 failed, 4 s

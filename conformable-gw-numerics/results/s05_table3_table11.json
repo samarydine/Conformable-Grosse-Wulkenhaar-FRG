@@ -1,0 +1,483 @@
+{
+ "script": "s05_table3_table11",
+ "passed": 95,
+ "failed": 0,
+ "seconds": 195,
+ "checks": [
+  {
+   "ok": true,
+   "label": "gamma_alpha, alpha=0.250",
+   "text": "0.0082549388   article 8.26e-3"
+  },
+  {
+   "ok": true,
+   "label": "Table 3, D=2, alpha=0.250, mu=4",
+   "text": "0.25317018   article 0.2532  (tol 0.0002)"
+  },
+  {
+   "ok": true,
+   "label": "   spread over the grids <= 4e-4",
+   "text": "1.2e-06"
+  },
+  {
+   "ok": true,
+   "label": "Table 3, D=2, alpha=0.250, mu=16",
+   "text": "0.25291243   article 0.2529  (tol 0.0002)"
+  },
+  {
+   "ok": true,
+   "label": "   spread over the grids <= 4e-4",
+   "text": "1.2e-06"
+  },
+  {
+   "ok": true,
+   "label": "Table 3, D=2, alpha=0.250, mu=64",
+   "text": "0.25234473   article 0.2523  (tol 0.0002)"
+  },
+  {
+   "ok": true,
+   "label": "   spread over the grids <= 4e-4",
+   "text": "1.3e-06"
+  },
+  {
+   "ok": true,
+   "label": "status of Prop. 5.6: c-lead at mu=64, alpha=1/4",
+   "text": "0.0028691085   article 0.00287"
+  },
+  {
+   "ok": true,
+   "label": "   gamma mu^-alpha",
+   "text": "0.0029185616   article 0.00292"
+  },
+  {
+   "ok": true,
+   "label": "gamma_alpha, alpha=0.333",
+   "text": "0.015825934   article 1.58e-2"
+  },
+  {
+   "ok": true,
+   "label": "Table 3, D=2, alpha=0.333, mu=4",
+   "text": "0.33808764   article 0.3381  (tol 0.0002)"
+  },
+  {
+   "ok": true,
+   "label": "   spread over the grids <= 4e-4",
+   "text": "1.8e-07"
+  },
+  {
+   "ok": true,
+   "label": "Table 3, D=2, alpha=0.333, mu=16",
+   "text": "0.3379626   article 0.3380  (tol 0.0002)"
+  },
+  {
+   "ok": true,
+   "label": "   spread over the grids <= 4e-4",
+   "text": "1.6e-07"
+  },
+  {
+   "ok": true,
+   "label": "Table 3, D=2, alpha=0.333, mu=64",
+   "text": "0.33675052   article 0.3367  (tol 0.0002)"
+  },
+  {
+   "ok": true,
+   "label": "   spread over the grids <= 4e-4",
+   "text": "1.1e-07"
+  },
+  {
+   "ok": true,
+   "label": "status of Prop. 5.6: c-lead at mu=64, alpha=1/3",
+   "text": "0.0037475952   article 0.00375"
+  },
+  {
+   "ok": true,
+   "label": "   gamma mu^-alpha",
+   "text": "0.0039564834   article 0.00396"
+  },
+  {
+   "ok": true,
+   "label": "gamma_alpha, alpha=0.500",
+   "text": "0.024612697   article 2.46e-2"
+  },
+  {
+   "ok": true,
+   "label": "Table 3, D=2, alpha=0.500, mu=4",
+   "text": "0.48873335   article 0.4887  (tol 0.0002)"
+  },
+  {
+   "ok": true,
+   "label": "   spread over the grids <= 4e-4",
+   "text": "1.4e-06"
+  },
+  {
+   "ok": true,
+   "label": "Table 3, D=2, alpha=0.500, mu=16",
+   "text": "0.50000729   article 0.5000  (tol 0.0002)"
+  },
+  {
+   "ok": true,
+   "label": "   spread over the grids <= 4e-4",
+   "text": "4.1e-06"
+  },
+  {
+   "ok": true,
+   "label": "Table 3, D=2, alpha=0.500, mu=64",
+   "text": "0.50151855   article 0.5015  (tol 0.0002)"
+  },
+  {
+   "ok": true,
+   "label": "   spread over the grids <= 4e-4",
+   "text": "2.1e-05"
+  },
+  {
+   "ok": true,
+   "label": "status of Prop. 5.6: c-lead at mu=64, alpha=1/2",
+   "text": "0.0016106134   article 0.00161"
+  },
+  {
+   "ok": true,
+   "label": "   gamma mu^-alpha - 0.42 E1/mu",
+   "text": "0.0016140691   article 0.00161"
+  },
+  {
+   "ok": true,
+   "label": "gamma_alpha, alpha=0.750",
+   "text": "0.019186233   article 1.92e-2"
+  },
+  {
+   "ok": true,
+   "label": "Table 3, D=2, alpha=0.750, mu=4",
+   "text": "0.68296228   article 0.6830  (tol 0.0002)"
+  },
+  {
+   "ok": true,
+   "label": "   spread over the grids <= 4e-4",
+   "text": "5.6e-05"
+  },
+  {
+   "ok": true,
+   "label": "Table 3, D=2, alpha=0.750, mu=16",
+   "text": "0.73222667   article 0.7322  (tol 0.0002)"
+  },
+  {
+   "ok": true,
+   "label": "   spread over the grids <= 4e-4",
+   "text": "8.0e-05"
+  },
+  {
+   "ok": true,
+   "label": "Table 3, D=2, alpha=0.750, mu=64",
+   "text": "0.74552787   article 0.7455  (tol 0.0002)"
+  },
+  {
+   "ok": true,
+   "label": "   spread over the grids <= 4e-4",
+   "text": "1.2e-04"
+  },
+  {
+   "ok": true,
+   "label": "App. E, alpha=3/4, 500 levels, leading part, mu=4",
+   "text": "0.7497525   article 0.74975  (tol 1.5e-05)"
+  },
+  {
+   "ok": true,
+   "label": "App. E, alpha=3/4, 500 levels, c-lead, mu=4",
+   "text": "-0.066818151   article -0.0668  (tol 0.00015)"
+  },
+  {
+   "ok": true,
+   "label": "App. E, alpha=3/4, 500 levels, leading part, mu=8",
+   "text": "0.74990926   article 0.74991  (tol 1.5e-05)"
+  },
+  {
+   "ok": true,
+   "label": "App. E, alpha=3/4, 500 levels, c-lead, mu=8",
+   "text": "-0.034979652   article -0.0349  (tol 0.00015)"
+  },
+  {
+   "ok": true,
+   "label": "App. E, alpha=3/4, 500 levels, leading part, mu=16",
+   "text": "0.74996741   article 0.74997  (tol 1.5e-05)"
+  },
+  {
+   "ok": true,
+   "label": "App. E, alpha=3/4, 500 levels, c-lead, mu=16",
+   "text": "-0.017780743   article -0.0178  (tol 0.00015)"
+  },
+  {
+   "ok": true,
+   "label": "App. E, alpha=3/4, 500 levels, leading part, mu=32",
+   "text": "0.74998846   article 0.74999  (tol 1.5e-05)"
+  },
+  {
+   "ok": true,
+   "label": "App. E, alpha=3/4, 500 levels, c-lead, mu=32",
+   "text": "-0.0089348204   article -0.0089  (tol 0.00015)"
+  },
+  {
+   "ok": true,
+   "label": "App. E, alpha=3/4, 500 levels, leading part, mu=64",
+   "text": "0.74999603   article 0.75000  (tol 1.5e-05)"
+  },
+  {
+   "ok": true,
+   "label": "App. E, alpha=3/4, 500 levels, c-lead, mu=64",
+   "text": "-0.0045271975   article -0.0044  (tol 0.00015)"
+  },
+  {
+   "ok": true,
+   "label": "App. E, alpha=3/4, 700 levels, leading part, mu=4",
+   "text": "0.74975249   article 0.74975  (tol 1.5e-05)"
+  },
+  {
+   "ok": true,
+   "label": "App. E, alpha=3/4, 700 levels, c-lead, mu=4",
+   "text": "-0.066762284   article -0.0668  (tol 0.00015)"
+  },
+  {
+   "ok": true,
+   "label": "App. E, alpha=3/4, 700 levels, leading part, mu=8",
+   "text": "0.74990925   article 0.74991  (tol 1.5e-05)"
+  },
+  {
+   "ok": true,
+   "label": "App. E, alpha=3/4, 700 levels, c-lead, mu=8",
+   "text": "-0.034912848   article -0.0349  (tol 0.00015)"
+  },
+  {
+   "ok": true,
+   "label": "App. E, alpha=3/4, 700 levels, leading part, mu=16",
+   "text": "0.74996739   article 0.74997  (tol 1.5e-05)"
+  },
+  {
+   "ok": true,
+   "label": "App. E, alpha=3/4, 700 levels, c-lead, mu=16",
+   "text": "-0.017700708   article -0.0178  (tol 0.00015)"
+  },
+  {
+   "ok": true,
+   "label": "App. E, alpha=3/4, 700 levels, leading part, mu=32",
+   "text": "0.7499884   article 0.74999  (tol 1.5e-05)"
+  },
+  {
+   "ok": true,
+   "label": "App. E, alpha=3/4, 700 levels, c-lead, mu=32",
+   "text": "-0.0088381888   article -0.0089  (tol 0.00015)"
+  },
+  {
+   "ok": true,
+   "label": "App. E, alpha=3/4, 700 levels, leading part, mu=64",
+   "text": "0.74999593   article 0.75000  (tol 1.5e-05)"
+  },
+  {
+   "ok": true,
+   "label": "App. E, alpha=3/4, 700 levels, c-lead, mu=64",
+   "text": "-0.0044090216   article -0.0044  (tol 0.00015)"
+  },
+  {
+   "ok": true,
+   "label": "c from the oscillator basis = c from the grid, alpha=0.750",
+   "text": "0.6984695 0.6984685"
+  },
+  {
+   "ok": true,
+   "label": "c from the oscillator basis = c from the grid, alpha=0.500",
+   "text": "0.4987470 0.4987469"
+  },
+  {
+   "ok": true,
+   "label": "c from the oscillator basis = c from the grid, alpha=0.333",
+   "text": "0.3379333 0.3379334"
+  },
+  {
+   "ok": true,
+   "label": "Table 3, D=4, alpha=0.250, mu=1",
+   "text": "0.25233013   article 0.2523  (tol 0.001)"
+  },
+  {
+   "ok": true,
+   "label": "Table 3, D=4, alpha=0.250, mu=2",
+   "text": "0.25290106   article 0.2529  (tol 0.001)"
+  },
+  {
+   "ok": true,
+   "label": "Table 3, D=4, alpha=0.250, mu=4",
+   "text": "0.25292061   article 0.2529  (tol 0.001)"
+  },
+  {
+   "ok": true,
+   "label": "Table 3, D=4, alpha=0.333, mu=1",
+   "text": "0.33389746   article 0.3339  (tol 0.001)"
+  },
+  {
+   "ok": true,
+   "label": "Table 3, D=4, alpha=0.333, mu=2",
+   "text": "0.33685802   article 0.3369  (tol 0.001)"
+  },
+  {
+   "ok": true,
+   "label": "Table 3, D=4, alpha=0.333, mu=4",
+   "text": "0.33781366   article 0.3378  (tol 0.001)"
+  },
+  {
+   "ok": true,
+   "label": "Table 11, N_D=1000, mu=1",
+   "text": "0.45273737   article 0.4527"
+  },
+  {
+   "ok": true,
+   "label": "Table 11, N_D=1000, mu=2",
+   "text": "0.47595463   article 0.4760"
+  },
+  {
+   "ok": true,
+   "label": "Table 11, N_D=1000, mu=4",
+   "text": "0.48798786   article 0.4880"
+  },
+  {
+   "ok": true,
+   "label": "Table 11, N_D=1000, mu=8",
+   "text": "0.49302385   article 0.4930"
+  },
+  {
+   "ok": true,
+   "label": "Table 11, N_D=1000, mu=16",
+   "text": "0.49413452   article 0.4941"
+  },
+  {
+   "ok": true,
+   "label": "Table 11, N_D=2000, mu=1",
+   "text": "0.45388439   article 0.4539"
+  },
+  {
+   "ok": true,
+   "label": "Table 11, N_D=2000, mu=2",
+   "text": "0.47735154   article 0.4774"
+  },
+  {
+   "ok": true,
+   "label": "Table 11, N_D=2000, mu=4",
+   "text": "0.48981544   article 0.4898"
+  },
+  {
+   "ok": true,
+   "label": "Table 11, N_D=2000, mu=8",
+   "text": "0.49551402   article 0.4955"
+  },
+  {
+   "ok": true,
+   "label": "Table 11, N_D=2000, mu=16",
+   "text": "0.49737507   article 0.4974"
+  },
+  {
+   "ok": true,
+   "label": "Table 11, N_D=3000, mu=1",
+   "text": "0.45423934   article 0.4542"
+  },
+  {
+   "ok": true,
+   "label": "Table 11, leading part, mu=1",
+   "text": "0.49678125   article 0.4968"
+  },
+  {
+   "ok": true,
+   "label": "Table 11, c-lead, mu=1",
+   "text": "-0.042541906   article -0.0425"
+  },
+  {
+   "ok": true,
+   "label": "Table 11, uncorrected, mu=1",
+   "text": "0.45125173   article 0.451"
+  },
+  {
+   "ok": true,
+   "label": "Table 11, N_D=3000, mu=2",
+   "text": "0.47777044   article 0.4778"
+  },
+  {
+   "ok": true,
+   "label": "Table 11, leading part, mu=2",
+   "text": "0.49832708   article 0.4983"
+  },
+  {
+   "ok": true,
+   "label": "Table 11, c-lead, mu=2",
+   "text": "-0.020556639   article -0.0206"
+  },
+  {
+   "ok": true,
+   "label": "Table 11, uncorrected, mu=2",
+   "text": "0.47190975   article 0.472"
+  },
+  {
+   "ok": true,
+   "label": "Table 11, N_D=3000, mu=4",
+   "text": "0.49035224   article 0.4904"
+  },
+  {
+   "ok": true,
+   "label": "Table 11, leading part, mu=4",
+   "text": "0.49916468   article 0.4992"
+  },
+  {
+   "ok": true,
+   "label": "Table 11, c-lead, mu=4",
+   "text": "-0.0088124362   article -0.0088"
+  },
+  {
+   "ok": true,
+   "label": "Table 11, uncorrected, mu=4",
+   "text": "0.47884543   article 0.479"
+  },
+  {
+   "ok": true,
+   "label": "Table 11, N_D=3000, mu=8",
+   "text": "0.49626052   article 0.4963"
+  },
+  {
+   "ok": true,
+   "label": "Table 11, leading part, mu=8",
+   "text": "0.49961836   article 0.4996"
+  },
+  {
+   "ok": true,
+   "label": "Table 11, c-lead, mu=8",
+   "text": "-0.0033578358   article -0.0034"
+  },
+  {
+   "ok": true,
+   "label": "Table 11, uncorrected, mu=8",
+   "text": "0.47384214   article 0.474"
+  },
+  {
+   "ok": true,
+   "label": "Table 11, N_D=3000, mu=16",
+   "text": "0.49844314   article 0.4984"
+  },
+  {
+   "ok": true,
+   "label": "Table 11, leading part, mu=16",
+   "text": "0.49987636   article 0.4999"
+  },
+  {
+   "ok": true,
+   "label": "Table 11, c-lead, mu=16",
+   "text": "-0.0014332218   article -0.0014"
+  },
+  {
+   "ok": true,
+   "label": "Table 11, uncorrected, mu=16",
+   "text": "0.45560716   article 0.456"
+  },
+  {
+   "ok": true,
+   "label": "c_12 at mu=64 within 1 %, alpha=0.5",
+   "text": "ratio 0.9989"
+  },
+  {
+   "ok": true,
+   "label": "c_12 at mu=64 within 1 %, alpha=0.25",
+   "text": "ratio 0.9929"
+  }
+ ]
+}

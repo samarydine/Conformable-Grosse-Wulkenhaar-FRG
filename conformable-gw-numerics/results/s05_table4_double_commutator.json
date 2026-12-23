@@ -1,0 +1,283 @@
+{
+ "script": "s05_table4_double_commutator",
+ "passed": 55,
+ "failed": 0,
+ "seconds": 83,
+ "checks": [
+  {
+   "ok": true,
+   "label": "Table 4, alpha=1.000, n<40",
+   "text": "2   article 2.000"
+  },
+  {
+   "ok": true,
+   "label": "Table 4, alpha=1.000, n<80",
+   "text": "2   article 2.000"
+  },
+  {
+   "ok": true,
+   "label": "Table 4, alpha=1.000, n<120",
+   "text": "2   article 2.000"
+  },
+  {
+   "ok": true,
+   "label": "Table 4, alpha=1.000, n<160",
+   "text": "2   article 2.000"
+  },
+  {
+   "ok": true,
+   "label": "Table 4, alpha=1.000, n<200",
+   "text": "2   article 2.000"
+  },
+  {
+   "ok": true,
+   "label": "smallest eigenvalue >= -0.0165, alpha=1.000",
+   "text": "2.0000"
+  },
+  {
+   "ok": true,
+   "label": "Table 4, alpha=0.750, n<120",
+   "text": "2.488481   article 2.488"
+  },
+  {
+   "ok": true,
+   "label": "smallest eigenvalue >= -0.0165, alpha=0.750",
+   "text": "0.0765"
+  },
+  {
+   "ok": true,
+   "label": "Table 4, alpha=0.500, n<40",
+   "text": "2.8410674   article 2.841"
+  },
+  {
+   "ok": true,
+   "label": "Table 4, alpha=0.500, n<80",
+   "text": "2.9553983   article 2.955"
+  },
+  {
+   "ok": true,
+   "label": "Table 4, alpha=0.500, n<120",
+   "text": "2.9794468   article 2.979"
+  },
+  {
+   "ok": true,
+   "label": "Table 4, alpha=0.500, n<160",
+   "text": "2.9882342   article 2.988"
+  },
+  {
+   "ok": true,
+   "label": "Table 4, alpha=0.500, n<200",
+   "text": "2.9923917   article 2.992"
+  },
+  {
+   "ok": true,
+   "label": "smallest eigenvalue >= -0.0165, alpha=0.500",
+   "text": "-0.0089"
+  },
+  {
+   "ok": true,
+   "label": "Table 4, alpha=0.333, n<40",
+   "text": "2.9839512   article 2.984"
+  },
+  {
+   "ok": true,
+   "label": "Table 4, alpha=0.333, n<80",
+   "text": "3.2526408   article 3.253"
+  },
+  {
+   "ok": true,
+   "label": "Table 4, alpha=0.333, n<120",
+   "text": "3.3008438   article 3.301"
+  },
+  {
+   "ok": true,
+   "label": "Table 4, alpha=0.333, n<160",
+   "text": "3.3165376   article 3.317"
+  },
+  {
+   "ok": true,
+   "label": "Table 4, alpha=0.333, n<200",
+   "text": "3.3233381   article 3.323"
+  },
+  {
+   "ok": true,
+   "label": "smallest eigenvalue >= -0.0165, alpha=0.333",
+   "text": "-0.0006"
+  },
+  {
+   "ok": true,
+   "label": "Table 4, alpha=0.250, n<40",
+   "text": "2.8432136   article 2.843"
+  },
+  {
+   "ok": true,
+   "label": "Table 4, alpha=0.250, n<80",
+   "text": "3.3781017   article 3.378"
+  },
+  {
+   "ok": true,
+   "label": "Table 4, alpha=0.250, n<120",
+   "text": "3.4615144   article 3.462"
+  },
+  {
+   "ok": true,
+   "label": "Table 4, alpha=0.250, n<160",
+   "text": "3.485141   article 3.485"
+  },
+  {
+   "ok": true,
+   "label": "Table 4, alpha=0.250, n<200",
+   "text": "3.494145   article 3.494"
+  },
+  {
+   "ok": true,
+   "label": "smallest eigenvalue >= -0.0165, alpha=0.250",
+   "text": "-0.0001"
+  },
+  {
+   "ok": true,
+   "label": "Appendix B formula on the grid, 1400 points",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "Appendix B formula on the grid, 2400 points",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "constant of Table 4, alpha=1/3-0.02, n<240",
+   "text": "3.3670268   article 3.367"
+  },
+  {
+   "ok": true,
+   "label": "   A/z2-alpha at mu=16 in [-1.1e-3,-7e-4], at 256 in [-4e-4,-1e-4]",
+   "text": "-8.9e-04 -1.6e-04"
+  },
+  {
+   "ok": true,
+   "label": "   c-alpha in 0.0045-0.0047, 0.0033-0.0034, 0.0023",
+   "text": "0.00446 0.00332 0.00229"
+  },
+  {
+   "ok": true,
+   "label": "constant of Table 4, alpha=1/3-0.01, n<240",
+   "text": "3.346892   article 3.347"
+  },
+  {
+   "ok": true,
+   "label": "   A/z2-alpha at mu=16 in [-1.1e-3,-7e-4], at 256 in [-4e-4,-1e-4]",
+   "text": "-8.6e-04 -1.4e-04"
+  },
+  {
+   "ok": true,
+   "label": "   c-alpha in 0.0045-0.0047, 0.0033-0.0034, 0.0023",
+   "text": "0.00456 0.00338 0.00231"
+  },
+  {
+   "ok": true,
+   "label": "constant of Table 4, alpha=1/3+0.00, n<240",
+   "text": "3.3268246   article 3.327"
+  },
+  {
+   "ok": true,
+   "label": "   A/z2-alpha at mu=16 in [-1.1e-3,-7e-4], at 256 in [-4e-4,-1e-4]",
+   "text": "-8.3e-04 -1.3e-04"
+  },
+  {
+   "ok": true,
+   "label": "   c-alpha in 0.0045-0.0047, 0.0033-0.0034, 0.0023",
+   "text": "0.00463 0.00342 0.00231"
+  },
+  {
+   "ok": true,
+   "label": "constant of Table 4, alpha=1/3+0.01, n<240",
+   "text": "3.3068075   article 3.307"
+  },
+  {
+   "ok": true,
+   "label": "   A/z2-alpha at mu=16 in [-1.1e-3,-7e-4], at 256 in [-4e-4,-1e-4]",
+   "text": "-7.9e-04 -1.2e-04"
+  },
+  {
+   "ok": true,
+   "label": "   c-alpha in 0.0045-0.0047, 0.0033-0.0034, 0.0023",
+   "text": "0.00465 0.00343 0.00229"
+  },
+  {
+   "ok": true,
+   "label": "constant of Table 4, alpha=1/3+0.02, n<240",
+   "text": "3.2868275   article 3.287"
+  },
+  {
+   "ok": true,
+   "label": "   A/z2-alpha at mu=16 in [-1.1e-3,-7e-4], at 256 in [-4e-4,-1e-4]",
+   "text": "-7.6e-04 -1.1e-04"
+  },
+  {
+   "ok": true,
+   "label": "   c-alpha in 0.0045-0.0047, 0.0033-0.0034, 0.0023",
+   "text": "0.00464 0.00343 0.00226"
+  },
+  {
+   "ok": true,
+   "label": "constant of Table 4, alpha=1/5-0.02, n<240",
+   "text": "3.6713546   article 3.671"
+  },
+  {
+   "ok": true,
+   "label": "   A/z2-alpha at mu=16 in [-1.1e-3,-7e-4], at 256 in [-4e-4,-1e-4]",
+   "text": "-1.0e-03 -3.9e-04"
+  },
+  {
+   "ok": true,
+   "label": "   c-alpha at mu=64",
+   "text": "2.9944782e-05   article 0.0000  (tol 0.0002)"
+  },
+  {
+   "ok": true,
+   "label": "constant of Table 4, alpha=1/5-0.01, n<240",
+   "text": "3.6425063   article 3.643"
+  },
+  {
+   "ok": true,
+   "label": "   A/z2-alpha at mu=16 in [-1.1e-3,-7e-4], at 256 in [-4e-4,-1e-4]",
+   "text": "-1.0e-03 -3.7e-04"
+  },
+  {
+   "ok": true,
+   "label": "constant of Table 4, alpha=1/5+0.00, n<240",
+   "text": "3.6155414   article 3.616"
+  },
+  {
+   "ok": true,
+   "label": "   A/z2-alpha at mu=16 in [-1.1e-3,-7e-4], at 256 in [-4e-4,-1e-4]",
+   "text": "-1.1e-03 -3.6e-04"
+  },
+  {
+   "ok": true,
+   "label": "constant of Table 4, alpha=1/5+0.01, n<240",
+   "text": "3.5900956   article 3.590"
+  },
+  {
+   "ok": true,
+   "label": "   A/z2-alpha at mu=16 in [-1.1e-3,-7e-4], at 256 in [-4e-4,-1e-4]",
+   "text": "-1.1e-03 -3.4e-04"
+  },
+  {
+   "ok": true,
+   "label": "constant of Table 4, alpha=1/5+0.02, n<240",
+   "text": "3.5658667   article 3.566"
+  },
+  {
+   "ok": true,
+   "label": "   A/z2-alpha at mu=16 in [-1.1e-3,-7e-4], at 256 in [-4e-4,-1e-4]",
+   "text": "-1.1e-03 -3.2e-04"
+  },
+  {
+   "ok": true,
+   "label": "   c-alpha at mu=64",
+   "text": "0.0015108915   article 0.0015  (tol 0.0002)"
+  }
+ ]
+}

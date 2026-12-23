@@ -1,0 +1,223 @@
+{
+ "script": "s02_weyl_law",
+ "passed": 43,
+ "failed": 0,
+ "seconds": 36,
+ "checks": [
+  {
+   "ok": true,
+   "label": "level E_0, alpha=1/2 (AOS-I)",
+   "text": "0.043647757   article 0.0436478"
+  },
+  {
+   "ok": true,
+   "label": "level E_1, alpha=1/2 (AOS-I)",
+   "text": "0.22286027   article 0.2228603"
+  },
+  {
+   "ok": true,
+   "label": "level E_2, alpha=1/2 (AOS-I)",
+   "text": "0.58251196   article 0.5825120"
+  },
+  {
+   "ok": true,
+   "label": "c_alpha E_n^alpha-(n+1/2), alpha=3/4, n=10, grid 1400",
+   "text": "0.002228007   article 0.0022"
+  },
+  {
+   "ok": true,
+   "label": "c_alpha E_n^alpha-(n+1/2), alpha=3/4, n=100, grid 1400",
+   "text": "0.00022798029   article 0.0002"
+  },
+  {
+   "ok": true,
+   "label": "c_alpha E_n^alpha-(n+1/2), alpha=3/4, n=300, grid 1400",
+   "text": "8.6902523e-05   article 0.0001"
+  },
+  {
+   "ok": true,
+   "label": "c_alpha E_n^alpha-(n+1/2), alpha=3/4, n=10, grid 2000",
+   "text": "0.0022278906   article 0.0022"
+  },
+  {
+   "ok": true,
+   "label": "c_alpha E_n^alpha-(n+1/2), alpha=3/4, n=100, grid 2000",
+   "text": "0.00022790209   article 0.0002"
+  },
+  {
+   "ok": true,
+   "label": "c_alpha E_n^alpha-(n+1/2), alpha=3/4, n=300, grid 2000",
+   "text": "7.6242888e-05   article 0.0001"
+  },
+  {
+   "ok": true,
+   "label": "c_alpha E_n^alpha-(n+1/2), alpha=2/3, n=10, grid 1400",
+   "text": "0.0039123726   article 0.0039"
+  },
+  {
+   "ok": true,
+   "label": "c_alpha E_n^alpha-(n+1/2), alpha=2/3, n=100, grid 1400",
+   "text": "0.00040640631   article 0.0004"
+  },
+  {
+   "ok": true,
+   "label": "c_alpha E_n^alpha-(n+1/2), alpha=2/3, n=300, grid 1400",
+   "text": "0.00013806047   article 0.0001"
+  },
+  {
+   "ok": true,
+   "label": "c_alpha E_n^alpha-(n+1/2), alpha=2/3, n=10, grid 2000",
+   "text": "0.0039123413   article 0.0039"
+  },
+  {
+   "ok": true,
+   "label": "c_alpha E_n^alpha-(n+1/2), alpha=2/3, n=100, grid 2000",
+   "text": "0.00040638959   article 0.0004"
+  },
+  {
+   "ok": true,
+   "label": "c_alpha E_n^alpha-(n+1/2), alpha=2/3, n=300, grid 2000",
+   "text": "0.00013591599   article 0.0001"
+  },
+  {
+   "ok": true,
+   "label": "levels below 1, alpha=0.500",
+   "text": "3   article 3"
+  },
+  {
+   "ok": true,
+   "label": "c_alpha, alpha=0.500",
+   "text": "3.3385074   article 3.3"
+  },
+  {
+   "ok": true,
+   "label": "levels below 1, alpha=0.333",
+   "text": "7   article 7"
+  },
+  {
+   "ok": true,
+   "label": "c_alpha, alpha=0.333",
+   "text": "6.9575716   article 7.0"
+  },
+  {
+   "ok": true,
+   "label": "levels below 1, alpha=0.250",
+   "text": "12   article 12"
+  },
+  {
+   "ok": true,
+   "label": "c_alpha, alpha=0.250",
+   "text": "11.852257   article 11.9"
+  },
+  {
+   "ok": true,
+   "label": "levels below 1, alpha=0.200",
+   "text": "18   article 18"
+  },
+  {
+   "ok": true,
+   "label": "c_alpha, alpha=0.200",
+   "text": "18.021253   article 18.0"
+  },
+  {
+   "ok": true,
+   "label": "Table 2: c_D (2,0.250)",
+   "text": "11.852257   article 11.85"
+  },
+  {
+   "ok": true,
+   "label": "Table 2: C (2,0.250)",
+   "text": "15.655373   article 15.66"
+  },
+  {
+   "ok": true,
+   "label": "Table 2: c_D (2,0.333)",
+   "text": "6.9575716   article 6.96"
+  },
+  {
+   "ok": true,
+   "label": "Table 2: C (2,0.333)",
+   "text": "10.599833   article 10.60"
+  },
+  {
+   "ok": true,
+   "label": "Table 2: c_D (2,0.500)",
+   "text": "3.3385074   article 3.34"
+  },
+  {
+   "ok": true,
+   "label": "Table 2: C (2,0.500)",
+   "text": "7.4162987   article 7.42"
+  },
+  {
+   "ok": true,
+   "label": "Table 2: c_D (2,0.750)",
+   "text": "1.6364551   article 1.64"
+  },
+  {
+   "ok": true,
+   "label": "Table 2: C (2,0.750)",
+   "text": "9.1707053   article 9.17"
+  },
+  {
+   "ok": true,
+   "label": "Table 2: c_D (4,0.250)",
+   "text": "130.22648   article 130.2"
+  },
+  {
+   "ok": true,
+   "label": "Table 2: C (4,0.250)",
+   "text": "289.29051   article 289.3"
+  },
+  {
+   "ok": true,
+   "label": "Table 2: c_D (4,0.333)",
+   "text": "42.75955   article 42.8"
+  },
+  {
+   "ok": true,
+   "label": "Table 2: C (4,0.333)",
+   "text": "164.1526   article 164.2"
+  },
+  {
+   "ok": true,
+   "label": "Table 2: c_D (6,0.250)",
+   "text": "1349.0291   article 1349"
+  },
+  {
+   "ok": true,
+   "label": "Table 2: C (6,0.250)",
+   "text": "7559.968   article 7560"
+  },
+  {
+   "ok": true,
+   "label": "c_D (6,1/6)",
+   "text": "14876.06   article 1.49e4"
+  },
+  {
+   "ok": true,
+   "label": "tadpole at mu=10 against item 1, in %, alpha=0.25",
+   "text": "-0.12444898   article -0.12"
+  },
+  {
+   "ok": true,
+   "label": "tadpole at mu=10 against item 1, in %, alpha=0.5",
+   "text": "-0.053363988   article -0.05"
+  },
+  {
+   "ok": true,
+   "label": "grid against oscillator basis, alpha=0.750",
+   "text": "levels 5.2e-06, |X1| 5.2e-06"
+  },
+  {
+   "ok": true,
+   "label": "grid against oscillator basis, alpha=0.500",
+   "text": "levels 4.5e-09, |X1| 4.7e-07"
+  },
+  {
+   "ok": true,
+   "label": "grid against oscillator basis, alpha=0.333",
+   "text": "levels 3.5e-06, |X1| 7.4e-09"
+  }
+ ]
+}

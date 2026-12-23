@@ -1,0 +1,233 @@
+{
+ "script": "appD_checks",
+ "passed": 45,
+ "failed": 0,
+ "seconds": 78,
+ "checks": [
+  {
+   "ok": true,
+   "label": "Lemma D.6 and (D.7) on all contractions",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "number of contractions",
+   "text": "110302   article 110302"
+  },
+  {
+   "ok": true,
+   "label": "Table 9, D=4, cut-off 16, T(0)",
+   "text": "51.018394   article 51.018"
+  },
+  {
+   "ok": true,
+   "label": "Table 9, D=4, cut-off 16, T(x)-T(0)",
+   "text": "-13.293388   article -13.293"
+  },
+  {
+   "ok": true,
+   "label": "Table 9, D=4, cut-off 16, subtracted",
+   "text": "4.6061613   article 4.6062"
+  },
+  {
+   "ok": true,
+   "label": "Table 9, D=4, cut-off 64, T(0)",
+   "text": "237.562   article 237.56"
+  },
+  {
+   "ok": true,
+   "label": "Table 9, D=4, cut-off 64, T(x)-T(0)",
+   "text": "-23.664163   article -23.664"
+  },
+  {
+   "ok": true,
+   "label": "Table 9, D=4, cut-off 64, subtracted",
+   "text": "4.9576676   article 4.9577"
+  },
+  {
+   "ok": true,
+   "label": "Table 9, D=4, cut-off 256, T(0)",
+   "text": "1000.0392   article 1000.0"
+  },
+  {
+   "ok": true,
+   "label": "Table 9, D=4, cut-off 256, T(x)-T(0)",
+   "text": "-34.568966   article -34.569"
+  },
+  {
+   "ok": true,
+   "label": "Table 9, D=4, cut-off 256, subtracted",
+   "text": "5.0499064   article 5.0499"
+  },
+  {
+   "ok": true,
+   "label": "Table 9, D=4, cut-off 1024, T(0)",
+   "text": "4066.4997   article 4066.5"
+  },
+  {
+   "ok": true,
+   "label": "Table 9, D=4, cut-off 1024, T(x)-T(0)",
+   "text": "-45.612569   article -45.613"
+  },
+  {
+   "ok": true,
+   "label": "Table 9, D=4, cut-off 1024, subtracted",
+   "text": "5.0732488   article 5.0732"
+  },
+  {
+   "ok": true,
+   "label": "Table 9, D=4, cut-off 4096, T(0)",
+   "text": "16348.956   article 16349"
+  },
+  {
+   "ok": true,
+   "label": "Table 9, D=4, cut-off 4096, T(x)-T(0)",
+   "text": "-56.691213   article -56.691"
+  },
+  {
+   "ok": true,
+   "label": "Table 9, D=4, cut-off 4096, subtracted",
+   "text": "5.0791022   article 5.0791"
+  },
+  {
+   "ok": true,
+   "label": "Table 9, D=8, cut-off 16, T(0)",
+   "text": "3885.9659   article 3886.0"
+  },
+  {
+   "ok": true,
+   "label": "Table 9, D=8, cut-off 16, T(x)-T(0)",
+   "text": "-227.7946   article -227.79"
+  },
+  {
+   "ok": true,
+   "label": "Table 9, D=8, cut-off 16, subtracted",
+   "text": "15.841762   article 15.842"
+  },
+  {
+   "ok": true,
+   "label": "Table 9, D=8, cut-off 64, T(0)",
+   "text": "18163.273   article 18163"
+  },
+  {
+   "ok": true,
+   "label": "Table 9, D=8, cut-off 64, T(x)-T(0)",
+   "text": "-373.95159   article -373.95"
+  },
+  {
+   "ok": true,
+   "label": "Table 9, D=8, cut-off 64, subtracted",
+   "text": "16.723819   article 16.724"
+  },
+  {
+   "ok": true,
+   "label": "Table 9, D=8, cut-off 256, T(0)",
+   "text": "76574.842   article 76575"
+  },
+  {
+   "ok": true,
+   "label": "Table 9, D=8, cut-off 256, T(x)-T(0)",
+   "text": "-524.694   article -524.69"
+  },
+  {
+   "ok": true,
+   "label": "Table 9, D=8, cut-off 256, subtracted",
+   "text": "16.95195   article 16.952"
+  },
+  {
+   "ok": true,
+   "label": "Table 9, D=8, cut-off 1024, T(0)",
+   "text": "311542.01   article 311542"
+  },
+  {
+   "ok": true,
+   "label": "Table 9, D=8, cut-off 1024, T(x)-T(0)",
+   "text": "-676.60765   article -676.61"
+  },
+  {
+   "ok": true,
+   "label": "Table 9, D=8, cut-off 1024, subtracted",
+   "text": "17.00947   article 17.009"
+  },
+  {
+   "ok": true,
+   "label": "Table 9, D=8, cut-off 4096, T(0)",
+   "text": "1252719.9   article 1252720"
+  },
+  {
+   "ok": true,
+   "label": "Table 9, D=8, cut-off 4096, T(x)-T(0)",
+   "text": "-828.81269   article -828.81"
+  },
+  {
+   "ok": true,
+   "label": "Table 9, D=8, cut-off 4096, subtracted",
+   "text": "17.02388   article 17.024"
+  },
+  {
+   "ok": true,
+   "label": "Table 10, alpha=1.000, 60 levels",
+   "text": "1   article 1.000"
+  },
+  {
+   "ok": true,
+   "label": "Table 10, alpha=1.000, 120 levels",
+   "text": "1   article 1.000"
+  },
+  {
+   "ok": true,
+   "label": "Table 10, alpha=0.750, 60 levels",
+   "text": "1.3502428   article 1.350"
+  },
+  {
+   "ok": true,
+   "label": "Table 10, alpha=0.750, 120 levels",
+   "text": "1.3796017   article 1.380"
+  },
+  {
+   "ok": true,
+   "label": "Table 10, alpha=0.667, 60 levels",
+   "text": "1.4729148   article 1.473"
+  },
+  {
+   "ok": true,
+   "label": "Table 10, alpha=0.667, 120 levels",
+   "text": "1.5055609   article 1.506"
+  },
+  {
+   "ok": true,
+   "label": "Table 10, alpha=0.500, 60 levels",
+   "text": "1.6425467   article 1.643"
+  },
+  {
+   "ok": true,
+   "label": "Table 10, alpha=0.500, 120 levels",
+   "text": "1.6634102   article 1.663"
+  },
+  {
+   "ok": true,
+   "label": "Table 10, alpha=0.400, 60 levels",
+   "text": "1.6799837   article 1.680"
+  },
+  {
+   "ok": true,
+   "label": "Table 10, alpha=0.400, 120 levels",
+   "text": "1.6865568   article 1.687"
+  },
+  {
+   "ok": true,
+   "label": "Table 10, alpha=0.333, 60 levels",
+   "text": "1.7710631   article 1.771"
+  },
+  {
+   "ok": true,
+   "label": "Table 10, alpha=0.333, 120 levels",
+   "text": "1.7710631   article 1.771"
+  },
+  {
+   "ok": true,
+   "label": "sum over the jumps of |exp(-tK)| at most 1.00",
+   "text": "1.0003"
+  }
+ ]
+}

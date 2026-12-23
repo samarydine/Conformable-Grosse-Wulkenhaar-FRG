@@ -1,0 +1,36 @@
+==============================================================================
+Table 3, finite omega
+==============================================================================
+  OK     conjugate gradient against dense inversion (article 1e-15): 4.4e-16
+         alpha=0.250 mu=16: 0.2529 0.2529 0.2530   spread 0.0000
+  OK     omega -> 0 agrees with the exact order (article 2e-4): 1.4e-07
+         alpha=0.250 mu=64: 0.2523 0.2524 0.2524   spread 0.0000
+  OK     spread at mu=64 <= 3e-3: 1.2e-05
+  OK     minimum of c, alpha=0.250: 0.25234601   article 0.252
+  OK     maximum of c, alpha=0.250: 0.25296358   article 0.253
+         alpha=0.333 mu=4: 0.3382 0.3387 0.3395   spread 0.0013
+  OK     omega -> 0 agrees with the exact order (article 2e-4): 4.4e-06
+         alpha=0.333 mu=16: 0.3380 0.3381 0.3383   spread 0.0003
+         alpha=0.333 mu=64: 0.3368 0.3368 0.3368   spread 0.0001
+  OK     spread at mu=64 <= 3e-3: 8.6e-05
+  OK     minimum of c, alpha=0.333: 0.33676015   article 0.337
+  OK     maximum of c, alpha=0.333: 0.33954914   article 0.340
+         alpha=0.500 mu=4: 0.4901 0.4943 0.5017   spread 0.0116
+  OK     spread at mu=4, alpha=0.5: 0.011613495   article 0.012
+  OK     omega -> 0 agrees with the exact order (article 2e-4): 3.8e-05
+         alpha=0.500 mu=16: 0.5004 0.5015 0.5034   spread 0.0031
+         alpha=0.500 mu=64: 0.5016 0.5019 0.5023   spread 0.0008
+  OK     spread at mu=64 <= 3e-3: 7.7e-04
+  OK     minimum of c, alpha=0.500: 0.49010654   article 0.490
+  OK     maximum of c, alpha=0.500: 0.50344125   article 0.503
+         alpha=0.750 mu=4: 0.6874 0.7029 0.7312   spread 0.0438
+  OK     spread at mu=4, alpha=0.75: 0.043802701   article 0.044
+  OK     omega -> 0 agrees with the exact order (article 2e-4): 1.4e-04
+         alpha=0.750 mu=16: 0.7330 0.7376 0.7453   spread 0.0123
+         alpha=0.750 mu=64: 0.7450 0.7461 0.7480   spread 0.0031
+  OK     spread at mu=64 <= 3e-3: 3.1e-03
+  OK     minimum of c, alpha=0.750: 0.68740851   article 0.687
+  OK     maximum of c, alpha=0.750: 0.74803807   article 0.748
+  OK     without the tail, min: 0.649171   article 0.649
+  OK     without the tail, max: 0.72726709   article 0.727
+  --> 21 passed, 0 failed, 849 s

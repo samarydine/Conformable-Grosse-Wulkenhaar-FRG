@@ -1,0 +1,203 @@
+{
+ "script": "s08_table8_t3",
+ "passed": 39,
+ "failed": 0,
+ "seconds": 4,
+ "checks": [
+  {
+   "ok": true,
+   "label": "Table 8, ghat=0.1, mu",
+   "text": "-0.034768542   article -0.0348"
+  },
+  {
+   "ok": true,
+   "label": "Table 8, ghat=0.1, c",
+   "text": "0.0040150251   article 0.0040"
+  },
+  {
+   "ok": true,
+   "label": "Table 8, ghat=0.1, nu",
+   "text": "-0.00028780868   article -0.0003"
+  },
+  {
+   "ok": true,
+   "label": "Table 8, ghat=0.1, eta",
+   "text": "-0.034899872   article -0.0349"
+  },
+  {
+   "ok": true,
+   "label": "Table 8, ghat=0.1, g",
+   "text": "0.099995997   article 0.1000"
+  },
+  {
+   "ok": true,
+   "label": "Table 8, ghat=0.1, theta_mu",
+   "text": "0.96281292   article 0.963"
+  },
+  {
+   "ok": true,
+   "label": "Table 8, ghat=0.1, theta_3",
+   "text": "-0.99983204   article -1.000"
+  },
+  {
+   "ok": true,
+   "label": "Table 8, ghat=0.1, theta_4",
+   "text": "-1.1138815   article -1.114"
+  },
+  {
+   "ok": true,
+   "label": "   marginal exponent",
+   "text": "-0e+00"
+  },
+  {
+   "ok": true,
+   "label": "Table 8, ghat=0.3, mu",
+   "text": "-0.11661047   article -0.1166"
+  },
+  {
+   "ok": true,
+   "label": "Table 8, ghat=0.3, c",
+   "text": "0.010903716   article 0.0109"
+  },
+  {
+   "ok": true,
+   "label": "Table 8, ghat=0.3, nu",
+   "text": "-0.0028642303   article -0.0029"
+  },
+  {
+   "ok": true,
+   "label": "Table 8, ghat=0.3, eta",
+   "text": "-0.1192396   article -0.1192"
+  },
+  {
+   "ok": true,
+   "label": "Table 8, ghat=0.3, g",
+   "text": "0.2995992   article 0.2996"
+  },
+  {
+   "ok": true,
+   "label": "Table 8, ghat=0.3, theta_mu",
+   "text": "0.85331422   article 0.853"
+  },
+  {
+   "ok": true,
+   "label": "Table 8, ghat=0.3, theta_3",
+   "text": "-0.99804925   article -0.998"
+  },
+  {
+   "ok": true,
+   "label": "Table 8, ghat=0.3, theta_4",
+   "text": "-1.4581912   article -1.458"
+  },
+  {
+   "ok": true,
+   "label": "   marginal exponent",
+   "text": "-0e+00"
+  },
+  {
+   "ok": true,
+   "label": "Table 8, ghat=0.6, mu",
+   "text": "-0.36965463   article -0.3697"
+  },
+  {
+   "ok": true,
+   "label": "Table 8, ghat=0.6, c",
+   "text": "0.014119116   article 0.0141"
+  },
+  {
+   "ok": true,
+   "label": "Table 8, ghat=0.6, nu",
+   "text": "-0.02129435   article -0.0213"
+  },
+  {
+   "ok": true,
+   "label": "Table 8, ghat=0.6, eta",
+   "text": "-0.44967246   article -0.4497"
+  },
+  {
+   "ok": true,
+   "label": "Table 8, ghat=0.6, g",
+   "text": "0.58110827   article 0.5811"
+  },
+  {
+   "ok": true,
+   "label": "Table 8, ghat=0.6, theta_mu",
+   "text": "0.18857341   article 0.189"
+  },
+  {
+   "ok": true,
+   "label": "Table 8, ghat=0.6, theta_3",
+   "text": "-0.98637676   article -0.986"
+  },
+  {
+   "ok": true,
+   "label": "Table 8, ghat=0.6, theta_4",
+   "text": "-3.4843258   article -3.484"
+  },
+  {
+   "ok": true,
+   "label": "   marginal exponent",
+   "text": "-0e+00"
+  },
+  {
+   "ok": true,
+   "label": "fold, step 0.001: ghat_max",
+   "text": "0.60558382   article 0.605584  (tol 1.1e-06)"
+  },
+  {
+   "ok": true,
+   "label": "fold: mu*",
+   "text": "-0.41035429   article -0.41035  (tol 3e-05)"
+  },
+  {
+   "ok": true,
+   "label": "fold: eta*",
+   "text": "-0.5232284   article -0.5232"
+  },
+  {
+   "ok": true,
+   "label": "fold: c",
+   "text": "0.012573783   article 0.0126"
+  },
+  {
+   "ok": true,
+   "label": "fold: nu",
+   "text": "-0.025377045   article -0.0254"
+  },
+  {
+   "ok": true,
+   "label": "fold: g*",
+   "text": "0.58035864   article 0.5804"
+  },
+  {
+   "ok": true,
+   "label": "fold: mass exponent vanishes",
+   "text": "[ 0.     -0.     -0.9886 -4.0515]"
+  },
+  {
+   "ok": true,
+   "label": "fold: theta_3",
+   "text": "-0.98859035   article -0.989"
+  },
+  {
+   "ok": true,
+   "label": "fold: theta_4",
+   "text": "-4.0515171   article -4.052"
+  },
+  {
+   "ok": true,
+   "label": "fold, step 0.002: ghat_max",
+   "text": "0.60558374   article 0.605584  (tol 1.1e-06)"
+  },
+  {
+   "ok": true,
+   "label": "fold, step 0.004: ghat_max",
+   "text": "0.60558345   article 0.605584  (tol 1.1e-06)"
+  },
+  {
+   "ok": true,
+   "label": "mu* below which eta* < -1",
+   "text": "-0.58841707   article -0.59"
+  }
+ ]
+}

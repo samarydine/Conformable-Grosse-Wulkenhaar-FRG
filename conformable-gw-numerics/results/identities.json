@@ -1,0 +1,363 @@
+{
+ "script": "identities",
+ "passed": 71,
+ "failed": 0,
+ "seconds": 8,
+ "checks": [
+  {
+   "ok": true,
+   "label": "2.1 Weyl constant at alpha=1 is 1",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "2.2 c_alpha alpha^2 -> 2/pi",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "2.1 area of |q|^(2/a)+|p|^(2/a)<=1, a=1/4",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "2.1 area of |q|^(2/a)+|p|^(2/a)<=1, a=1/2",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "2.1 area of |q|^(2/a)+|p|^(2/a)<=1, a=1",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "A. convolution of two planar densities",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "2.4 (L+R)/2 - J = Delta/4",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "2.4 (L+R)/2 + J = P_star",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "(2.12) K_Omega",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "(2.13) Laplacian coefficient",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "Prop. 2.4 rank-one form",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "Rem. 2.8 parity intertwines omega and -omega",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "Rem. 2.8 it does not preserve Tr Phi^4",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "(2.18)/(D.7) degree",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "   half the commutative degree in d=2s",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "   s<2: no planar divergence with N>=4",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "Lemma 3.1 Hessian",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "A. Stieltjes transform k=2",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "A. Stieltjes transform k=3",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "A. Stieltjes transform k=4",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "s B(s,1-s) = Gamma(1+s)Gamma(1-s)",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "s B(s,2-s) = Gamma(1+s)Gamma(2-s)",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "Thm. 4.1 Ward identity, arbitrary spectrum",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "   with a regulator",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "(4.4) limit of (4.3) for a general symmetric Gamma",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "(4.2) reproduces the one-loop self-energy",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "R_0 -> s",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "4B(s+1,2-s)/B(s,2-s) = 2s",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "(5.7) exact identity",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "Step 4: convexity bound",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "App. B Leibniz formula",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "App. B Q = 3/16 p q^2 p - 3/32",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "App. B q^2p^2+p^2q^2 = 2pq^2p-2",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "Lemma 5.4 (1) Q = 2",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "Prop. 5.6 c_12 = i/(6 mu^2)",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "Prop. 6.2 first integral",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "derivation of (6.1)",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "(7.4) beta of the coupling",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "(7.5) beta of Omega",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "Cor. 7.4 values",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "   alpha = 1",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "Cor. 7.5 derivative",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "   denominator - 4 Omega^2 = (1-alpha)(1-Omega^2)^2",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "Prop. 7.6 invariant",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "   elementary integral at alpha = 1/2",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "Cor. 7.7 expansion at small Omega",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "Litim threshold",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "(8.4)",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "(8.7) solves the flow",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "Prop. 8.3: 1-eps1-eps2 -> 1/2 as s -> 2",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "Prop. 8.5 (iii)",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "(8.9) from (8.8)",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "(8.10): series solves the linear equation",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "(8.11) eigenfunctions",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "Prop. 8.6 total derivative",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "   residue R_d for every d",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "(8.13) defect",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "   vanishes for rho = 1",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "(8.14)",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "   Litim defect at 0 is 2-s",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "Lemma 8.8 integration by parts",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "Lemma 8.8 integration by parts",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "(8.17)",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "Prop. 8.9 Jacobian",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "   exponents",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "   s(2-s)/(4-s)",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "Prop. 8.13 (i) vertex",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "   derivative in a",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "Prop. D.13 step 1, loop",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "Prop. D.13 step 1, tree",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "Cor. D.21 Cauchy-Schwarz",
+   "text": ""
+  }
+ ]
+}
