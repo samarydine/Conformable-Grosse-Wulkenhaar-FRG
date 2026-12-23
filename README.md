@@ -7,6 +7,7 @@ the computed value, with a tolerance of about half a unit of its last digit. The
 scripts. A script ends with an error if one comparison fails.
 
 ```
+cd conformable-gw-numerics
 pip install -r requirements.txt
 python run_all.py          # everything, about 30 min
 python run_all.py quick    # without the long scripts
@@ -27,7 +28,8 @@ python run_all.py test     # fast tests only
 | `appD_checks.py` | power counting on 110 302 contractions, tadpole, jump sums | App. D, Tables 9 and 10 |
 | `figures.py` | the three figures, written to `figures/` | Figures 1–3 |
 
-The functions are in `cgw/`. The outputs of the last run are in `results/` (text and JSON).
+All the code is in the folder `conformable-gw-numerics/`: the scripts in `scripts/`, the functions in `cgw/`, the outputs of the last
+run in `results/` (text and JSON).
 
 ## Method
 The planar oscillator is diagonalised in two independent ways: on a periodic grid with the discrete Fourier transform
@@ -39,4 +41,4 @@ The sums over levels are completed by the Weyl law above the last level.
 - The fold of the T3 flow and the spectral gap of Δ⋆ are numerical observations.
 
 ## Licence
-To be chosen by the authors before publication (MIT is suggested).
+MIT, see the file `LICENSE` at the root of the repository.

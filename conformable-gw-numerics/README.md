@@ -39,4 +39,4 @@ The sums over levels are completed by the Weyl law above the last level.
 - The fold of the T3 flow and the spectral gap of Δ⋆ are numerical observations.
 
 ## Licence
-To be chosen by the authors before publication (MIT is suggested).
+MIT, see the file `LICENSE` at the root of the repository.
