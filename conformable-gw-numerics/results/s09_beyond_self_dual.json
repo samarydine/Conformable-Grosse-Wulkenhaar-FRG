@@ -1,0 +1,313 @@
+{
+ "script": "s09_beyond_self_dual",
+ "passed": 61,
+ "failed": 0,
+ "seconds": 28,
+ "checks": [
+  {
+   "ok": true,
+   "label": "E|Tr U|^2 = Tr exp(-T K_+), alpha=0.500, omega=0.5",
+   "text": "35.290 +- 0.602, exact 35.716"
+  },
+  {
+   "ok": true,
+   "label": "   and at most the bound (9.7), alpha=0.500, omega=0.5",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "variance bound (9.5), alpha=0.500, omega=0.5",
+   "text": "1.21e+04 <= 1.68e+06"
+  },
+  {
+   "ok": true,
+   "label": "0 <= log E exp(-gV) <= 2 g^2 Var V (9.6), alpha=0.500, omega=0.5",
+   "text": "0.1042 <= 0.5000"
+  },
+  {
+   "ok": true,
+   "label": "Proposition 9.5, alpha=0.500, omega=0.5",
+   "text": "upper -1.4e-01, lower 1.0e-02"
+  },
+  {
+   "ok": true,
+   "label": "E|Tr U|^2 = Tr exp(-T K_+), alpha=0.500, omega=-0.7",
+   "text": "38.831 +- 1.218, exact 37.755"
+  },
+  {
+   "ok": true,
+   "label": "   and at most the bound (9.7), alpha=0.500, omega=-0.7",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "variance bound (9.5), alpha=0.500, omega=-0.7",
+   "text": "1.26e+04 <= 1.3e+07"
+  },
+  {
+   "ok": true,
+   "label": "0 <= log E exp(-gV) <= 2 g^2 Var V (9.6), alpha=0.500, omega=-0.7",
+   "text": "0.1055 <= 0.5000"
+  },
+  {
+   "ok": true,
+   "label": "Proposition 9.5, alpha=0.500, omega=-0.7",
+   "text": "upper -2.9e-01, lower 1.9e-02"
+  },
+  {
+   "ok": true,
+   "label": "E|Tr U|^2 = Tr exp(-T K_+), alpha=0.333, omega=0.5",
+   "text": "85.339 +- 0.486, exact 85.236"
+  },
+  {
+   "ok": true,
+   "label": "   and at most the bound (9.7), alpha=0.333, omega=0.5",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "variance bound (9.5), alpha=0.333, omega=0.5",
+   "text": "9.84e+04 <= 1.39e+07"
+  },
+  {
+   "ok": true,
+   "label": "0 <= log E exp(-gV) <= 2 g^2 Var V (9.6), alpha=0.333, omega=0.5",
+   "text": "0.1098 <= 0.5000"
+  },
+  {
+   "ok": true,
+   "label": "Proposition 9.5, alpha=0.333, omega=0.5",
+   "text": "upper -1.0e-02, lower 4.8e-04"
+  },
+  {
+   "ok": true,
+   "label": "E|Tr U|^2 = Tr exp(-T K_+), alpha=0.333, omega=-0.7",
+   "text": "85.599 +- 0.681, exact 85.997"
+  },
+  {
+   "ok": true,
+   "label": "   and at most the bound (9.7), alpha=0.333, omega=-0.7",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "variance bound (9.5), alpha=0.333, omega=-0.7",
+   "text": "1e+05 <= 1.07e+08"
+  },
+  {
+   "ok": true,
+   "label": "0 <= log E exp(-gV) <= 2 g^2 Var V (9.6), alpha=0.333, omega=-0.7",
+   "text": "0.1096 <= 0.5000"
+  },
+  {
+   "ok": true,
+   "label": "Proposition 9.5, alpha=0.333, omega=-0.7",
+   "text": "upper -1.8e-02, lower 9.3e-04"
+  },
+  {
+   "ok": true,
+   "label": "E|Tr U|^2 = Tr exp(-T K_+), alpha=0.750, omega=0.5",
+   "text": "19.805 +- 0.663, exact 19.618"
+  },
+  {
+   "ok": true,
+   "label": "   and at most the bound (9.7), alpha=0.750, omega=0.5",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "variance bound (9.5), alpha=0.750, omega=0.5",
+   "text": "2.73e+03 <= 3.61e+05"
+  },
+  {
+   "ok": true,
+   "label": "0 <= log E exp(-gV) <= 2 g^2 Var V (9.6), alpha=0.750, omega=0.5",
+   "text": "0.1032 <= 0.5000"
+  },
+  {
+   "ok": true,
+   "label": "Proposition 9.5, alpha=0.750, omega=0.5",
+   "text": "upper -5.5e-01, lower 5.6e-02"
+  },
+  {
+   "ok": true,
+   "label": "E|Tr U|^2 = Tr exp(-T K_+), alpha=0.750, omega=-0.7",
+   "text": "21.336 +- 1.213, exact 22.316"
+  },
+  {
+   "ok": true,
+   "label": "   and at most the bound (9.7), alpha=0.750, omega=-0.7",
+   "text": ""
+  },
+  {
+   "ok": true,
+   "label": "variance bound (9.5), alpha=0.750, omega=-0.7",
+   "text": "3.08e+03 <= 2.78e+06"
+  },
+  {
+   "ok": true,
+   "label": "0 <= log E exp(-gV) <= 2 g^2 Var V (9.6), alpha=0.750, omega=-0.7",
+   "text": "0.1045 <= 0.5000"
+  },
+  {
+   "ok": true,
+   "label": "Proposition 9.5, alpha=0.750, omega=-0.7",
+   "text": "upper -1.3e+00, lower 9.5e-02"
+  },
+  {
+   "ok": true,
+   "label": "Table 7, alpha=1.000, T=2",
+   "text": "4.9413691   article 4.94"
+  },
+  {
+   "ok": true,
+   "label": "Table 7, alpha=1.000, T=1",
+   "text": "5.138782   article 5.14"
+  },
+  {
+   "ok": true,
+   "label": "Table 7, alpha=1.000, T=0.5",
+   "text": "5.1773523   article 5.18"
+  },
+  {
+   "ok": true,
+   "label": "Table 7, alpha=1.000, T=0.25",
+   "text": "4.7478539   article 4.75"
+  },
+  {
+   "ok": true,
+   "label": "Table 7, alpha=1.000, 30 against 42 levels, T >= 1/2",
+   "text": "1.9e-02"
+  },
+  {
+   "ok": true,
+   "label": "Table 7, alpha=0.750, T=2",
+   "text": "3.5633886   article 3.56"
+  },
+  {
+   "ok": true,
+   "label": "Table 7, alpha=0.750, T=1",
+   "text": "3.6440772   article 3.64"
+  },
+  {
+   "ok": true,
+   "label": "Table 7, alpha=0.750, T=0.5",
+   "text": "3.6760373   article 3.68"
+  },
+  {
+   "ok": true,
+   "label": "Table 7, alpha=0.750, T=0.25",
+   "text": "3.6624152   article 3.66"
+  },
+  {
+   "ok": true,
+   "label": "Table 7, alpha=0.750, 30 against 42 levels, T >= 1/2",
+   "text": "1.3e-03"
+  },
+  {
+   "ok": true,
+   "label": "Table 7, alpha=0.667, T=2",
+   "text": "2.8335747   article 2.83"
+  },
+  {
+   "ok": true,
+   "label": "Table 7, alpha=0.667, T=1",
+   "text": "2.9004297   article 2.90"
+  },
+  {
+   "ok": true,
+   "label": "Table 7, alpha=0.667, T=0.5",
+   "text": "2.930923   article 2.93"
+  },
+  {
+   "ok": true,
+   "label": "Table 7, alpha=0.667, T=0.25",
+   "text": "2.9397975   article 2.94"
+  },
+  {
+   "ok": true,
+   "label": "Table 7, alpha=0.667, 30 against 42 levels, T >= 1/2",
+   "text": "3.3e-04"
+  },
+  {
+   "ok": true,
+   "label": "Table 7, alpha=0.500, T=2",
+   "text": "1.3845406   article 1.38"
+  },
+  {
+   "ok": true,
+   "label": "Table 7, alpha=0.500, T=1",
+   "text": "1.4263198   article 1.43"
+  },
+  {
+   "ok": true,
+   "label": "Table 7, alpha=0.500, T=0.5",
+   "text": "1.4506222   article 1.45"
+  },
+  {
+   "ok": true,
+   "label": "Table 7, alpha=0.500, T=0.25",
+   "text": "1.4637944   article 1.46"
+  },
+  {
+   "ok": true,
+   "label": "Table 7, alpha=0.500, 30 against 42 levels, T >= 1/2",
+   "text": "2.4e-05"
+  },
+  {
+   "ok": true,
+   "label": "Table 7, alpha=0.333, T=2",
+   "text": "0.39526258   article 0.40"
+  },
+  {
+   "ok": true,
+   "label": "Table 7, alpha=0.333, T=1",
+   "text": "0.40932612   article 0.41"
+  },
+  {
+   "ok": true,
+   "label": "Table 7, alpha=0.333, T=0.5",
+   "text": "0.41938624   article 0.42"
+  },
+  {
+   "ok": true,
+   "label": "Table 7, alpha=0.333, T=0.25",
+   "text": "0.42630602   article 0.43"
+  },
+  {
+   "ok": true,
+   "label": "Table 7, alpha=0.333, 30 against 42 levels, T >= 1/2",
+   "text": "2.5e-04"
+  },
+  {
+   "ok": true,
+   "label": "brackets, alpha=1.000: 1.98 <= integral of [U_t] <= 2.01",
+   "text": "1.987 .. 2.000"
+  },
+  {
+   "ok": true,
+   "label": "brackets, alpha=1.000: integral of [U_t - 1] <= 1.45 (t e)^(1/2)",
+   "text": "1.368"
+  },
+  {
+   "ok": true,
+   "label": "brackets, alpha=0.667: 1.98 <= integral of [U_t] <= 2.01",
+   "text": "2.001 .. 2.009"
+  },
+  {
+   "ok": true,
+   "label": "brackets, alpha=0.667: integral of [U_t - 1] <= 1.45 (t e)^(1/2)",
+   "text": "1.445"
+  },
+  {
+   "ok": true,
+   "label": "brackets, alpha=0.500: 1.98 <= integral of [U_t] <= 2.01",
+   "text": "2.000 .. 2.008"
+  },
+  {
+   "ok": true,
+   "label": "brackets, alpha=0.500: integral of [U_t - 1] <= 1.45 (t e)^(1/2)",
+   "text": "1.420"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+==============================================================================
+Semiclassical limit
+==============================================================================
+  OK     r(0.8) increases towards 1, alpha=1.000: 0.98033
+  OK     r(0.8), alpha=1.000: 0.980328   article 0.980
+  OK     r(0.2) increases towards 1, alpha=1.000: 0.99875
+  OK     r(0.2), alpha=1.000: 0.9987513   article 0.9988
+  OK     r(0.06) increases towards 1, alpha=1.000: 0.99982
+  OK     r(0.06), alpha=1.000: 0.99982406   article 0.9998
+  OK     heat trace (2.7) at tau=0.1 within 0.3 %, alpha=1.000: 0.99958
+  OK     |c_12| at mu=8 in [2.57e-3, 2.60e-3], alpha=1.000: 2.5734e-03
+  OK     bound (6.9), between 2.8e-3 and 3.5e-3, alpha=1.000: 2.9924e-03
+  OK     r(0.8) increases towards 1, alpha=0.750: 0.97336
+  OK     r(0.2) increases towards 1, alpha=0.750: 0.99660
+  OK     r(0.06) increases towards 1, alpha=0.750: 0.99944
+  OK     heat trace (2.7) at tau=0.1 within 0.3 %, alpha=0.750: 0.99893
+  OK     |c_12| at mu=8 in [2.57e-3, 2.60e-3], alpha=0.750: 2.5973e-03
+  OK     bound (6.9), between 2.8e-3 and 3.5e-3, alpha=0.750: 2.8395e-03
+  OK     r(0.8) increases towards 1, alpha=0.667: 0.97095
+  OK     r(0.8), alpha=0.667: 0.97094999   article 0.971
+  OK     r(0.2) increases towards 1, alpha=0.667: 0.99532
+  OK     r(0.2), alpha=0.667: 0.99531703   article 0.9953
+  OK     r(0.06) increases towards 1, alpha=0.667: 0.99906
+  OK     r(0.06), alpha=0.667: 0.99905585   article 0.9991
+  OK     heat trace (2.7) at tau=0.1 within 0.3 %, alpha=0.667: 0.99861
+  OK     |c_12| at mu=8 in [2.57e-3, 2.60e-3], alpha=0.667: 2.5959e-03
+  OK     bound (6.9), between 2.8e-3 and 3.5e-3, alpha=0.667: 2.8363e-03
+  OK     r(0.8) increases towards 1, alpha=0.500: 0.96699
+  OK     r(0.2) increases towards 1, alpha=0.500: 0.99152
+  OK     r(0.06) increases towards 1, alpha=0.500: 0.99744
+  OK     heat trace (2.7) at tau=0.1 within 0.3 %, alpha=0.500: 0.99786
+  OK     |c_12| at mu=8 in [2.57e-3, 2.60e-3], alpha=0.500: 2.5889e-03
+  OK     bound (6.9), between 2.8e-3 and 3.5e-3, alpha=0.500: 2.9879e-03
+  OK     r(0.8) increases towards 1, alpha=0.333: 0.96662
+  OK     r(0.8), alpha=0.333: 0.96661925   article 0.967
+  OK     r(0.2) increases towards 1, alpha=0.333: 0.98635
+  OK     r(0.2), alpha=0.333: 0.98634579   article 0.9863
+  OK     r(0.06) increases towards 1, alpha=0.333: 0.99381
+  OK     r(0.06), alpha=0.333: 0.9938086   article 0.9938
+  OK     heat trace (2.7) at tau=0.1 within 0.3 %, alpha=0.333: 0.99743
+  OK     |c_12| at mu=8 in [2.57e-3, 2.60e-3], alpha=0.333: 2.5712e-03
+  OK     bound (6.9), between 2.8e-3 and 3.5e-3, alpha=0.333: 3.4635e-03
+  --> 39 passed, 0 failed, 11 s

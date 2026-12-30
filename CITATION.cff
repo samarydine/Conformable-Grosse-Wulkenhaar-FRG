@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite the article and this archive."
+title: "Programs for: Renormalisation group flow of conformable Grosse–Wulkenhaar models"
+type: software
+authors:
+  - family-names: "Ousmane Samary"
+    given-names: "Dine"
+  - family-names: "Kpera"
+    given-names: "Bio Wahabou"
+  - family-names: "Akpassou"
+    given-names: "Alban"
+date-released: 2026-12-30
+license: MIT
+doi: 10.5281/zenodo.25565787
+repository-code: "https://github.com/samarydine/Conformable-Grosse-Wulkenhaar-FRG"

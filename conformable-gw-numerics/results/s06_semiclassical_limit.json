@@ -1,0 +1,203 @@
+{
+ "script": "s06_semiclassical_limit",
+ "passed": 39,
+ "failed": 0,
+ "seconds": 11,
+ "checks": [
+  {
+   "ok": true,
+   "label": "r(0.8) increases towards 1, alpha=1.000",
+   "text": "0.98033"
+  },
+  {
+   "ok": true,
+   "label": "r(0.8), alpha=1.000",
+   "text": "0.980328   article 0.980"
+  },
+  {
+   "ok": true,
+   "label": "r(0.2) increases towards 1, alpha=1.000",
+   "text": "0.99875"
+  },
+  {
+   "ok": true,
+   "label": "r(0.2), alpha=1.000",
+   "text": "0.9987513   article 0.9988"
+  },
+  {
+   "ok": true,
+   "label": "r(0.06) increases towards 1, alpha=1.000",
+   "text": "0.99982"
+  },
+  {
+   "ok": true,
+   "label": "r(0.06), alpha=1.000",
+   "text": "0.99982406   article 0.9998"
+  },
+  {
+   "ok": true,
+   "label": "heat trace (2.7) at tau=0.1 within 0.3 %, alpha=1.000",
+   "text": "0.99958"
+  },
+  {
+   "ok": true,
+   "label": "|c_12| at mu=8 in [2.57e-3, 2.60e-3], alpha=1.000",
+   "text": "2.5734e-03"
+  },
+  {
+   "ok": true,
+   "label": "bound (6.9), between 2.8e-3 and 3.5e-3, alpha=1.000",
+   "text": "2.9924e-03"
+  },
+  {
+   "ok": true,
+   "label": "r(0.8) increases towards 1, alpha=0.750",
+   "text": "0.97336"
+  },
+  {
+   "ok": true,
+   "label": "r(0.2) increases towards 1, alpha=0.750",
+   "text": "0.99660"
+  },
+  {
+   "ok": true,
+   "label": "r(0.06) increases towards 1, alpha=0.750",
+   "text": "0.99944"
+  },
+  {
+   "ok": true,
+   "label": "heat trace (2.7) at tau=0.1 within 0.3 %, alpha=0.750",
+   "text": "0.99893"
+  },
+  {
+   "ok": true,
+   "label": "|c_12| at mu=8 in [2.57e-3, 2.60e-3], alpha=0.750",
+   "text": "2.5973e-03"
+  },
+  {
+   "ok": true,
+   "label": "bound (6.9), between 2.8e-3 and 3.5e-3, alpha=0.750",
+   "text": "2.8395e-03"
+  },
+  {
+   "ok": true,
+   "label": "r(0.8) increases towards 1, alpha=0.667",
+   "text": "0.97095"
+  },
+  {
+   "ok": true,
+   "label": "r(0.8), alpha=0.667",
+   "text": "0.97094999   article 0.971"
+  },
+  {
+   "ok": true,
+   "label": "r(0.2) increases towards 1, alpha=0.667",
+   "text": "0.99532"
+  },
+  {
+   "ok": true,
+   "label": "r(0.2), alpha=0.667",
+   "text": "0.99531703   article 0.9953"
+  },
+  {
+   "ok": true,
+   "label": "r(0.06) increases towards 1, alpha=0.667",
+   "text": "0.99906"
+  },
+  {
+   "ok": true,
+   "label": "r(0.06), alpha=0.667",
+   "text": "0.99905585   article 0.9991"
+  },
+  {
+   "ok": true,
+   "label": "heat trace (2.7) at tau=0.1 within 0.3 %, alpha=0.667",
+   "text": "0.99861"
+  },
+  {
+   "ok": true,
+   "label": "|c_12| at mu=8 in [2.57e-3, 2.60e-3], alpha=0.667",
+   "text": "2.5959e-03"
+  },
+  {
+   "ok": true,
+   "label": "bound (6.9), between 2.8e-3 and 3.5e-3, alpha=0.667",
+   "text": "2.8363e-03"
+  },
+  {
+   "ok": true,
+   "label": "r(0.8) increases towards 1, alpha=0.500",
+   "text": "0.96699"
+  },
+  {
+   "ok": true,
+   "label": "r(0.2) increases towards 1, alpha=0.500",
+   "text": "0.99152"
+  },
+  {
+   "ok": true,
+   "label": "r(0.06) increases towards 1, alpha=0.500",
+   "text": "0.99744"
+  },
+  {
+   "ok": true,
+   "label": "heat trace (2.7) at tau=0.1 within 0.3 %, alpha=0.500",
+   "text": "0.99786"
+  },
+  {
+   "ok": true,
+   "label": "|c_12| at mu=8 in [2.57e-3, 2.60e-3], alpha=0.500",
+   "text": "2.5889e-03"
+  },
+  {
+   "ok": true,
+   "label": "bound (6.9), between 2.8e-3 and 3.5e-3, alpha=0.500",
+   "text": "2.9879e-03"
+  },
+  {
+   "ok": true,
+   "label": "r(0.8) increases towards 1, alpha=0.333",
+   "text": "0.96662"
+  },
+  {
+   "ok": true,
+   "label": "r(0.8), alpha=0.333",
+   "text": "0.96661925   article 0.967"
+  },
+  {
+   "ok": true,
+   "label": "r(0.2) increases towards 1, alpha=0.333",
+   "text": "0.98635"
+  },
+  {
+   "ok": true,
+   "label": "r(0.2), alpha=0.333",
+   "text": "0.98634579   article 0.9863"
+  },
+  {
+   "ok": true,
+   "label": "r(0.06) increases towards 1, alpha=0.333",
+   "text": "0.99381"
+  },
+  {
+   "ok": true,
+   "label": "r(0.06), alpha=0.333",
+   "text": "0.9938086   article 0.9938"
+  },
+  {
+   "ok": true,
+   "label": "heat trace (2.7) at tau=0.1 within 0.3 %, alpha=0.333",
+   "text": "0.99743"
+  },
+  {
+   "ok": true,
+   "label": "|c_12| at mu=8 in [2.57e-3, 2.60e-3], alpha=0.333",
+   "text": "2.5712e-03"
+  },
+  {
+   "ok": true,
+   "label": "bound (6.9), between 2.8e-3 and 3.5e-3, alpha=0.333",
+   "text": "3.4635e-03"
+  }
+ ]
+}

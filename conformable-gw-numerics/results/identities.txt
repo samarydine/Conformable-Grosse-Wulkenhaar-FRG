@@ -1,0 +1,75 @@
+==============================================================================
+Closed-form identities
+==============================================================================
+  OK     2.1 Weyl constant at alpha=1 is 1: 
+  OK     2.2 c_alpha alpha^2 -> 2/pi: 
+  OK     2.1 area of |q|^(2/a)+|p|^(2/a)<=1, a=1/4: 
+  OK     2.1 area of |q|^(2/a)+|p|^(2/a)<=1, a=1/2: 
+  OK     2.1 area of |q|^(2/a)+|p|^(2/a)<=1, a=1: 
+  OK     A. convolution of two planar densities: 
+  OK     2.4 (L+R)/2 - J = Delta/4: 
+  OK     2.4 (L+R)/2 + J = P_star: 
+  OK     (2.13) K_Omega: 
+  OK     (2.14) Laplacian coefficient: 
+  OK     Prop. 2.5 rank-one form: 
+  OK     Rem. 2.9 parity intertwines omega and -omega: 
+  OK     Rem. 2.9 it does not preserve Tr Phi^4: 
+  OK     (2.18)/(5.7) degree: 
+  OK        half the commutative degree in d=2s: 
+  OK        s<2: no planar divergence with N>=4: 
+  OK     Lemma 3.1 Hessian: 
+  OK     A. Stieltjes transform k=2: 
+  OK     A. Stieltjes transform k=3: 
+  OK     A. Stieltjes transform k=4: 
+  OK     s B(s,1-s) = Gamma(1+s)Gamma(1-s): 
+  OK     s B(s,2-s) = Gamma(1+s)Gamma(2-s): 
+  OK     Thm. 4.1 Ward identity, arbitrary spectrum: 
+  OK        with a regulator: 
+  OK     (4.4) limit of (4.3) for a general symmetric Gamma: 
+  OK     (4.2) reproduces the one-loop self-energy: 
+  OK     R_0 -> s: 
+  OK     4B(s+1,2-s)/B(s,2-s) = 2s: 
+  OK     (6.5) exact identity: 
+  OK     Step 4: convexity bound: 
+  OK     Section 6.3 Leibniz formula: 
+  OK     Section 6.3 Q = 3/16 p q^2 p - 3/32: 
+  OK     Section 6.3 q^2p^2+p^2q^2 = 2pq^2p-2: 
+  OK     Lemma 6.6 (1) Q = 2: 
+  OK     Prop. 6.8 c_12 = i/(6 mu^2): 
+  OK     Prop. 7.2 first integral: 
+  OK     derivation of (7.1): 
+  OK     (8.5) beta of the coupling: 
+  OK     (8.6) beta of Omega: 
+  OK     Cor. 8.3 values: 
+  OK        alpha = 1: 
+  OK     Cor. 8.4 derivative: 
+  OK        denominator - 4 Omega^2 = (1-alpha)(1-Omega^2)^2: 
+  OK     Prop. 8.5 invariant: 
+  OK        elementary integral at alpha = 1/2: 
+  OK     Cor. 8.6 expansion at small Omega: 
+  OK     Litim threshold: 
+  OK     (10.4): 
+  OK     (10.7) solves the flow: 
+  OK     Prop. 10.3: 1-eps1-eps2 -> 1/2 as s -> 2: 
+  OK     Prop. 10.5 (iii): 
+  OK     (10.9) from (10.8): 
+  OK     (10.10): series solves the linear equation: 
+  OK     (10.11) eigenfunctions: 
+  OK     Prop. 10.6 total derivative: 
+  OK        residue R_d for every d: 
+  OK     (10.13) defect: 
+  OK        vanishes for rho = 1: 
+  OK     (10.14): 
+  OK        Litim defect at 0 is 2-s: 
+  OK     Lemma 10.8 integration by parts: 
+  OK     Lemma 10.8 integration by parts: 
+  OK     (10.17): 
+  OK     Prop. 10.9 Jacobian: 
+  OK        exponents: 
+  OK        s(2-s)/(4-s): 
+  OK     Prop. 10.13 (i) vertex: 
+  OK        derivative in a: 
+  OK     Prop. 5.12 step 1, loop: 
+  OK     Prop. 5.12 step 1, tree: 
+  OK     Cor. 9.17 Cauchy-Schwarz: 
+  --> 71 passed, 0 failed, 6 s

@@ -1,0 +1,65 @@
+==============================================================================
+Beyond one loop for every Omega > 0
+==============================================================================
+  OK     E|Tr U|^2 = Tr exp(-T K_+), alpha=0.500, omega=0.5: 35.290 +- 0.602, exact 35.716
+  OK        and at most the bound (9.7), alpha=0.500, omega=0.5: 
+  OK     variance bound (9.5), alpha=0.500, omega=0.5: 1.21e+04 <= 1.68e+06
+  OK     0 <= log E exp(-gV) <= 2 g^2 Var V (9.6), alpha=0.500, omega=0.5: 0.1042 <= 0.5000
+  OK     Proposition 9.5, alpha=0.500, omega=0.5: upper -1.4e-01, lower 1.0e-02
+  OK     E|Tr U|^2 = Tr exp(-T K_+), alpha=0.500, omega=-0.7: 38.831 +- 1.218, exact 37.755
+  OK        and at most the bound (9.7), alpha=0.500, omega=-0.7: 
+  OK     variance bound (9.5), alpha=0.500, omega=-0.7: 1.26e+04 <= 1.3e+07
+  OK     0 <= log E exp(-gV) <= 2 g^2 Var V (9.6), alpha=0.500, omega=-0.7: 0.1055 <= 0.5000
+  OK     Proposition 9.5, alpha=0.500, omega=-0.7: upper -2.9e-01, lower 1.9e-02
+  OK     E|Tr U|^2 = Tr exp(-T K_+), alpha=0.333, omega=0.5: 85.339 +- 0.486, exact 85.236
+  OK        and at most the bound (9.7), alpha=0.333, omega=0.5: 
+  OK     variance bound (9.5), alpha=0.333, omega=0.5: 9.84e+04 <= 1.39e+07
+  OK     0 <= log E exp(-gV) <= 2 g^2 Var V (9.6), alpha=0.333, omega=0.5: 0.1098 <= 0.5000
+  OK     Proposition 9.5, alpha=0.333, omega=0.5: upper -1.0e-02, lower 4.8e-04
+  OK     E|Tr U|^2 = Tr exp(-T K_+), alpha=0.333, omega=-0.7: 85.599 +- 0.681, exact 85.997
+  OK        and at most the bound (9.7), alpha=0.333, omega=-0.7: 
+  OK     variance bound (9.5), alpha=0.333, omega=-0.7: 1e+05 <= 1.07e+08
+  OK     0 <= log E exp(-gV) <= 2 g^2 Var V (9.6), alpha=0.333, omega=-0.7: 0.1096 <= 0.5000
+  OK     Proposition 9.5, alpha=0.333, omega=-0.7: upper -1.8e-02, lower 9.3e-04
+  OK     E|Tr U|^2 = Tr exp(-T K_+), alpha=0.750, omega=0.5: 19.805 +- 0.663, exact 19.618
+  OK        and at most the bound (9.7), alpha=0.750, omega=0.5: 
+  OK     variance bound (9.5), alpha=0.750, omega=0.5: 2.73e+03 <= 3.61e+05
+  OK     0 <= log E exp(-gV) <= 2 g^2 Var V (9.6), alpha=0.750, omega=0.5: 0.1032 <= 0.5000
+  OK     Proposition 9.5, alpha=0.750, omega=0.5: upper -5.5e-01, lower 5.6e-02
+  OK     E|Tr U|^2 = Tr exp(-T K_+), alpha=0.750, omega=-0.7: 21.336 +- 1.213, exact 22.316
+  OK        and at most the bound (9.7), alpha=0.750, omega=-0.7: 
+  OK     variance bound (9.5), alpha=0.750, omega=-0.7: 3.08e+03 <= 2.78e+06
+  OK     0 <= log E exp(-gV) <= 2 g^2 Var V (9.6), alpha=0.750, omega=-0.7: 0.1045 <= 0.5000
+  OK     Proposition 9.5, alpha=0.750, omega=-0.7: upper -1.3e+00, lower 9.5e-02
+  OK     Table 7, alpha=1.000, T=2: 4.9413691   article 4.94
+  OK     Table 7, alpha=1.000, T=1: 5.138782   article 5.14
+  OK     Table 7, alpha=1.000, T=0.5: 5.1773523   article 5.18
+  OK     Table 7, alpha=1.000, T=0.25: 4.7478539   article 4.75
+  OK     Table 7, alpha=1.000, 30 against 42 levels, T >= 1/2: 1.9e-02
+  OK     Table 7, alpha=0.750, T=2: 3.5633886   article 3.56
+  OK     Table 7, alpha=0.750, T=1: 3.6440772   article 3.64
+  OK     Table 7, alpha=0.750, T=0.5: 3.6760373   article 3.68
+  OK     Table 7, alpha=0.750, T=0.25: 3.6624152   article 3.66
+  OK     Table 7, alpha=0.750, 30 against 42 levels, T >= 1/2: 1.3e-03
+  OK     Table 7, alpha=0.667, T=2: 2.8335747   article 2.83
+  OK     Table 7, alpha=0.667, T=1: 2.9004297   article 2.90
+  OK     Table 7, alpha=0.667, T=0.5: 2.930923   article 2.93
+  OK     Table 7, alpha=0.667, T=0.25: 2.9397975   article 2.94
+  OK     Table 7, alpha=0.667, 30 against 42 levels, T >= 1/2: 3.3e-04
+  OK     Table 7, alpha=0.500, T=2: 1.3845406   article 1.38
+  OK     Table 7, alpha=0.500, T=1: 1.4263198   article 1.43
+  OK     Table 7, alpha=0.500, T=0.5: 1.4506222   article 1.45
+  OK     Table 7, alpha=0.500, T=0.25: 1.4637944   article 1.46
+  OK     Table 7, alpha=0.500, 30 against 42 levels, T >= 1/2: 2.4e-05
+  OK     Table 7, alpha=0.333, T=2: 0.39526258   article 0.40
+  OK     Table 7, alpha=0.333, T=1: 0.40932612   article 0.41
+  OK     Table 7, alpha=0.333, T=0.5: 0.41938624   article 0.42
+  OK     Table 7, alpha=0.333, T=0.25: 0.42630602   article 0.43
+  OK     Table 7, alpha=0.333, 30 against 42 levels, T >= 1/2: 2.5e-04
+  OK     brackets, alpha=1.000: 1.98 <= integral of [U_t] <= 2.01: 1.987 .. 2.000
+  OK     brackets, alpha=1.000: integral of [U_t - 1] <= 1.45 (t e)^(1/2): 1.368
+  OK     brackets, alpha=0.667: 1.98 <= integral of [U_t] <= 2.01: 2.001 .. 2.009
+  OK     brackets, alpha=0.667: integral of [U_t - 1] <= 1.45 (t e)^(1/2): 1.445
+  OK     brackets, alpha=0.500: 1.98 <= integral of [U_t] <= 2.01: 2.000 .. 2.008
+  OK     brackets, alpha=0.500: integral of [U_t - 1] <= 1.45 (t e)^(1/2): 1.420
+  --> 61 passed, 0 failed, 28 s
